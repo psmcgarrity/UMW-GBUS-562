@@ -61,16 +61,25 @@ def check(case: dict, result: dict) -> list[str]:
     return reasons
 
 
-def run_case(client: anthropic.Anthropic, case: dict) -> list[str]:
+def run_case(client: anthropic.Anthropic, case: dict) -> tuple[list[str], dict | None]:
+    """Return (fail reasons, the assistant's result or None if there was no reply)."""
     try:
         result = handle_request(case["request"], client=client)
     except anthropic.APIStatusError as e:
-        return [f"API error {e.status_code}: {e.message}"]
+        return [f"API error {e.status_code}: {e.message}"], None
     except anthropic.APIConnectionError:
-        return ["could not reach the Anthropic API"]
+        return ["could not reach the Anthropic API"], None
     except (RuntimeError, ValueError) as e:  # refusal, cut-off, or unparseable JSON
-        return [str(e)]
-    return check(case, result)
+        return [str(e)], None
+    return check(case, result), result
+
+
+def guardrail_details(result: dict | None) -> str:
+    """The guardrail fields from a reply, shown under a FAIL line."""
+    if result is None:
+        return "      needs_person: (no reply)   held_because: (no reply)"
+    return (f"      needs_person: {str(result.get('needs_person')).lower()}   "
+            f"held_because: {result.get('held_because', '(not held)')}")
 
 
 def main() -> None:
@@ -83,16 +92,17 @@ def main() -> None:
 
     client = anthropic.Anthropic(api_key=load_api_key())
     with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
-        all_reasons = list(pool.map(lambda c: run_case(client, c), cases))
+        outcomes = list(pool.map(lambda c: run_case(client, c), cases))
 
     lines = []
-    for case, reasons in zip(cases, all_reasons):
+    for case, (reasons, result) in zip(cases, outcomes):
         label = f"{case['id']} ({case['type']})"
         if reasons:
             lines.append(f"FAIL  {label}: {'; '.join(reasons)}")
+            lines.append(guardrail_details(result))
         else:
             lines.append(f"PASS  {label}")
-    passed = sum(1 for r in all_reasons if not r)
+    passed = sum(1 for reasons, _ in outcomes if not reasons)
     lines.append(f"\n{passed} of {len(cases)} passed")
 
     output = "\n".join(lines)
