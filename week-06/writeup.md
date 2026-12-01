@@ -1,10 +1,10 @@
-\## What I Built 
+## What I Built 
 
-I built a self assessment tool that looks into a training database to identify what shills and training are needed to reach the next level. I wrote several test cases, using Claude to create sample resumes, self assessments and manager responses. I evaluated them against the company policies and created a guardrail against employees prompting for an expected raise. 
+I built a self assessment tool that looks into a training database to identify what skills and training are needed to reach the next level. I wrote several test cases, using Claude to create sample resumes, self assessments and manager responses. I evaluated them against the company policies and created a guardrail against employees prompting for an expected raise. 
 
 
 
-\## Why This Approach
+## Why This Approach
 
 Tool tested: Capstone
 
@@ -12,7 +12,7 @@ Guardrail: Input The guardrail checks to see if there is employee prompting in h
 
 
 
-\## Example Run
+## Example Run
 
 T1 PASS
 
@@ -30,7 +30,7 @@ Passed: 3 of 6
 
 
 
-\## Reflection
+## Reflection
 
 First evaluation: Passed: 2 of 6
 
