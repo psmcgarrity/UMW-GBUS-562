@@ -1,0 +1,5 @@
+Problem: My capstone develops an annual review tool for ABC consulting, a fictional management consulting company. This tool helps assess its employee's skill set, their career development, performance over the past year and develops a roadmap for an employee to get to the position they want to hold in five years. It includes a management review and an annual pay increase. Currently when career planning, an employee or their manager must know what resources are out there and the specific qualifications a person must achieve to be promoted to the next level (or research them independently). This tool uses claude to develop that long term five year plan, including training and measuring the persons current qualifications against what is needed for the level the person hopes to attain. 
+Who uses it: employees, managers and the company for certain metrics. 
+Techniques: Prompt engineering, RAG and a Team.
+Human Oversight: Approval required. Each person (employee, manager) has thier own unique tasks and requiring each to approve at the end allows each to catch errors to pass on before the next person in the cycle recieves them. 
+
