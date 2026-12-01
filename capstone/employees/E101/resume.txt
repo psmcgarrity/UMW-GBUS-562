@@ -1,0 +1,39 @@
+JORDAN ELLIS
+Washington, DC | jordan.ellis@example.com | (FICTIONAL PERSON - COURSE PROJECT)
+
+SUMMARY
+Operations research consultant with three years of experience building optimization and
+simulation models for logistics and government clients. Comfortable taking a client
+problem from data to a working model and a clear recommendation.
+
+EXPERIENCE
+ABC Consulting, Washington, DC
+Consultant, Operations Research Practice                          Jun 2025 - present
+- Built a mixed-integer model that redesigned a regional food distributor's 14-warehouse
+  network; the client adopted a plan projected to cut transport costs by 9%.
+- Owned the scheduling workstream for a state transit agency, producing driver rosters
+  for 1,200 operators with Python and Google OR-Tools.
+- Wrote the technical approach for two proposals (one won, $450K).
+- Onboarded two new analysts and reviewed their model code.
+
+Analyst, Operations Research Practice                             Jun 2023 - Jun 2025
+- Prepared and cleaned shipment data (12M rows) in SQL and Python for network studies.
+- Ran discrete-event simulations of a port's container yard built by a senior colleague.
+- Built dashboards summarising model results for client project teams.
+
+Graduate Research Assistant, State University                    Aug 2021 - May 2023
+- Developed heuristics for vehicle routing with time windows; co-author of one
+  conference paper.
+
+EDUCATION
+M.S. Operations Research, State University (fictional)                        2023
+B.S. Industrial Engineering, Lakeside Polytechnic (fictional)                 2021
+
+SKILLS
+Optimization: linear and mixed-integer programming, Gurobi, Google OR-Tools, Pyomo
+Simulation: SimPy, basic AnyLogic
+Programming: Python, SQL, Git, pandas
+Other: Tableau, technical writing
+
+CERTIFICATIONS AND TRAINING
+ABC Academy: Client Communication Essentials (2024), Structured Problem Solving (2024)

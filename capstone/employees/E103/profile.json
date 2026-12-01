@@ -1,0 +1,12 @@
+{
+  "employee_id": "E103",
+  "name": "Daniel Whitfield",
+  "level": "Manager",
+  "track": "Economics",
+  "manager": "Gloria Nakamura",
+  "manager_level": "Principal",
+  "start_date": "2017-08-21",
+  "office": "Washington, DC",
+  "review_year": 2026,
+  "fictional": true
+}

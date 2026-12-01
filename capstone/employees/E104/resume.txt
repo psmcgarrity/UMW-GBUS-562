@@ -1,0 +1,29 @@
+SOFIA LINDQVIST
+Denver, CO | sofia.lindqvist@example.com | (FICTIONAL PERSON - COURSE PROJECT)
+
+SUMMARY
+Statistician in my first full year at ABC, working on survey analysis and program
+evaluation for state and federal agencies.
+
+EXPERIENCE
+ABC Consulting, Denver, CO
+Analyst, Statistics Practice                                       Jul 2025 - present
+- Cleaned, coded and weighted data for a statewide household energy survey
+  (8,400 responses).
+- Produced the tables and confidence intervals for a federal workforce program evaluation.
+- Built control charts tracking call-center wait times for a state benefits agency.
+
+Statistics Intern, Mountain State Health Department (fictional)    May 2024 - Aug 2024
+- Analysed vaccination survey data in R; wrote a summary brief for program staff.
+
+EDUCATION
+M.S. Applied Statistics, Front Range University (fictional)                    2025
+B.S. Mathematics, Pine Valley College (fictional)                              2023
+
+SKILLS
+Statistics: regression, survey weighting, confidence intervals, control charts
+Programming: R (tidyverse, survey package), SAS (basic), SQL
+Tools: Git, Quarto, Excel
+
+CERTIFICATIONS AND TRAINING
+ABC Academy: Client Communication Essentials (2025)

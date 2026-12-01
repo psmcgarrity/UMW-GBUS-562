@@ -1,0 +1,12 @@
+{
+  "employee_id": "E102",
+  "name": "Maya Okafor",
+  "level": "Senior Consultant",
+  "track": "Data Science",
+  "manager": "Tom Brandt",
+  "manager_level": "Senior Manager",
+  "start_date": "2020-09-08",
+  "office": "Chicago, IL",
+  "review_year": 2026,
+  "fictional": true
+}

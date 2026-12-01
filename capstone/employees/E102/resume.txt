@@ -1,0 +1,39 @@
+MAYA OKAFOR
+Chicago, IL | maya.okafor@example.com | (FICTIONAL PERSON - COURSE PROJECT)
+
+SUMMARY
+Data scientist with six years of consulting experience delivering machine-learning and
+data-platform projects for health care and financial services clients. Leads workstreams
+from problem framing through deployment.
+
+EXPERIENCE
+ABC Consulting, Chicago, IL
+Senior Consultant, Data Science Practice                          Jan 2024 - present
+- Led a four-person workstream building a hospital readmission-risk model; deployed on the
+  client's Azure environment with monthly drift monitoring.
+- Designed the data pipeline (dbt, Snowflake) feeding a regional bank's credit-risk models.
+- Ran a bias review of a claims-triage model and presented findings to the client's
+  model-risk committee.
+- Mentor to one analyst through the ABC Mentoring Program.
+
+Consultant, Data Science Practice                                  Sep 2021 - Dec 2023
+- Built gradient-boosting churn models for an insurance client; analysed A/B tests of
+  retention offers.
+- Packaged models as tested Python libraries for client hand-off.
+
+Analyst, Data Science Practice                                     Sep 2020 - Aug 2021
+- Data preparation and exploratory analysis in SQL and Python.
+
+EDUCATION
+M.S. Data Science, Northfield University (fictional)                           2020
+B.A. Mathematics and Economics, Riverside College (fictional)                  2018
+
+SKILLS
+Machine learning: scikit-learn, XGBoost, PyTorch (basic), model evaluation, fairness metrics
+Data engineering: SQL, dbt, Snowflake, Airflow, Azure ML
+Experimentation: A/B testing, difference-in-differences (basic)
+Programming: Python, Git, Docker
+
+CERTIFICATIONS AND TRAINING
+ABC Academy: Leading a Workstream (2024), Production ML at ABC (2023)
+Microsoft Certified: Azure Data Scientist Associate (2023)

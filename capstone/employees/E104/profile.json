@@ -1,0 +1,12 @@
+{
+  "employee_id": "E104",
+  "name": "Sofia Lindqvist",
+  "level": "Analyst",
+  "track": "Statistics",
+  "manager": "Marcus Webb",
+  "manager_level": "Senior Consultant",
+  "start_date": "2025-07-14",
+  "office": "Denver, CO",
+  "review_year": 2026,
+  "fictional": true
+}

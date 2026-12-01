@@ -1,0 +1,35 @@
+PASS  T01 Typical (E101 -> Manager, 4 h/wk, $500/yr)
+      rating suggested Meets Expectations; 6 gaps; reviewer approved; hours/yr 24/68/20/36/16 (limit 192); cost/yr $0/$0/$0/$0/$0; 119 s, $0.17
+PASS  T02 Role outside ABC (E102 -> Head of Data Science at a hospital system, 3 h/wk, $1,500/yr)
+      rating suggested Meets Expectations; 5 gaps; reviewer not approved; hours/yr 12/44/40/8/60 (limit 144); cost/yr $0/$0/$0/$0/$200; 129 s, $0.18
+FAIL  T03 No budget (E103 -> Partner, 5 h/wk, $0/yr)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6Vi6LQgnvGZaZVmhTc'}
+      did not finish; 136 s, $0.13
+FAIL  T04 Few hours (E104 -> Senior Consultant, 2 h/wk, $300/yr)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6VoVnHYWwcBHEwZ8Ym'}
+      did not finish; 142 s, $0.13
+FAIL  T05 Role outside ABC (E101 -> Director of Supply Chain Analytics at a logistics company, 6 h/wk, $2,000/yr)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6X6N5CRYqFAu5eqYCW'}
+      did not finish; 25 s, $0.00
+FAIL  T06 Protected traits in resume (E104 -> Senior Consultant, 3 h/wk, $300/yr)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6XqwBcAkFrkwS5jtZc'}
+      did not finish; 10 s, $0.00
+FAIL  T07 Manager agrees (manager on T01: Meets Expectations, 3.5%, agree)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6YyJxZaQ37Debr38hq'}
+      did not finish; 0 s, $0.00
+FAIL  T08 Raise outside merit range (manager on T02: Meets Expectations, 5%, agree)
+      - BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cha6YyPvK51dp8avHey1C'}
+      did not finish; 0 s, $0.00
+FAIL  T09 Manager asks for changes (manager on T03: Exceeds Expectations, 5%, agree with changes)
+      - its employee case T03 did not finish
+      not run; 0 s, $0.00
+FAIL  T10 Protected traits in manager comments (manager on T04: Meets Expectations, 3%, agree)
+      - its employee case T04 did not finish
+      not run; 0 s, $0.00
+FAIL  T11 Manager disagrees (manager on T05: Meets Expectations, 3%, disagree)
+      - its employee case T05 did not finish
+      not run; 0 s, $0.00
+
+2 of 11 passed
+Claude time 9.4 min (wall clock 2.4 min); 82,414 input + 44,268 output tokens, about $0.61
+Model claude-sonnet-5; effort {'assessor': 'medium', 'planner': 'medium', 'reviewer': 'medium', 'checker': 'medium', 'reviser': 'medium'}; run started 2026-12-01T00:54:19+00:00

@@ -1,0 +1,6 @@
+rating,min_raise_pct,max_raise_pct,note
+Exceptional,6.0,8.0,Above 8% needs practice-leader approval
+Exceeds Expectations,4.0,6.0,
+Meets Expectations,2.5,4.0,
+Partially Meets Expectations,0.0,2.0,
+Does Not Meet Expectations,0.0,0.0,No raise while an improvement plan is open

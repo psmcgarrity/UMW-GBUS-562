@@ -1,0 +1,36 @@
+DANIEL WHITFIELD
+Washington, DC | daniel.whitfield@example.com | (FICTIONAL PERSON - COURSE PROJECT)
+
+SUMMARY
+Economist with nine years of experience leading regulatory impact analyses and economic
+impact studies for federal agencies. Runs engagements of up to $1.2M and manages a team
+of five.
+
+EXPERIENCE
+ABC Consulting, Washington, DC
+Manager, Economics Practice                                        Jan 2023 - present
+- Runs a $1.2M regulatory impact analysis program for a federal transportation agency;
+  three analyses published with the agency's final rules.
+- Led the economic impact study of a proposed regional rail line for a state government.
+- Manages five direct reports (two consultants, three analysts).
+- Led two proposals ($800K won; $600K lost).
+
+Senior Consultant, Economics Practice                              Jan 2020 - Dec 2022
+- Led benefit-cost workstreams following OMB Circular A-4 guidance.
+- Built difference-in-differences studies of state broadband subsidies.
+
+Consultant, Economics Practice                                     Aug 2017 - Dec 2019
+- Built forecasting and cost models in Stata and R.
+
+EDUCATION
+Ph.D. Economics, Eastbrook University (fictional)                              2017
+B.A. Economics, Hillcrest College (fictional)                                  2011
+
+SKILLS
+Econometrics: panel data, difference-in-differences, instrumental variables
+Policy analysis: benefit-cost analysis, regulatory impact analysis, input-output models
+Forecasting: ARIMA, scenario analysis
+Programming: Stata, R, some Python
+
+PUBLICATIONS
+Two working papers on broadband subsidies (fictional), 2021 and 2023

@@ -1,0 +1,12 @@
+{
+  "employee_id": "E101",
+  "name": "Jordan Ellis",
+  "level": "Consultant",
+  "track": "Operations Research",
+  "manager": "Renee Castillo",
+  "manager_level": "Manager",
+  "start_date": "2023-06-12",
+  "office": "Washington, DC",
+  "review_year": 2026,
+  "fictional": true
+}

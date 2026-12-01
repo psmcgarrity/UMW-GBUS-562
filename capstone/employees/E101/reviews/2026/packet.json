@@ -1,0 +1,691 @@
+{
+  "status": "sent",
+  "generated_at": "2026-11-30T23:58:14+00:00",
+  "model": "claude-sonnet-5",
+  "employee": {
+    "employee_id": "E101",
+    "name": "Jordan Ellis",
+    "level": "Consultant",
+    "track": "Operations Research",
+    "manager": "Renee Castillo",
+    "manager_level": "Manager",
+    "start_date": "2023-06-12",
+    "office": "Washington, DC",
+    "review_year": 2026,
+    "fictional": true
+  },
+  "request": {
+    "target_role": "Manager",
+    "hours_per_week": 4.0,
+    "budget_per_year": 500.0,
+    "resume_file": "resume.pdf"
+  },
+  "target": {
+    "role": "Manager",
+    "on_abc_ladder": true,
+    "abc_level": "Manager",
+    "requirements_source": "ABC career framework"
+  },
+  "assessment": {
+    "skills": [
+      {
+        "area": "Client delivery",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Owned the optimization model for the food-distributor network redesign and the transit scheduling workstream end to end with light supervision, matching the Consultant expectation of owning a workstream task."
+      },
+      {
+        "area": "Communication",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Presented own work to client staff six times (goal was four) and drafted report sections; however, the April steering-committee presentation went too deep into the model and lost a senior audience, per both self-assessment and manager notes."
+      },
+      {
+        "area": "Problem solving",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Chose and justified a mixed-integer formulation for the warehouse network and an OR-Tools approach for driver scheduling, explaining the choice to the client, consistent with solving well-defined problems at the Consultant level."
+      },
+      {
+        "area": "Leadership and people",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Onboarded two new analysts and reviewed their code weekly; manager notes confirm the analysts found the reviews helpful, matching the informal onboarding/review expectation."
+      },
+      {
+        "area": "Business development",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Wrote the technical approach for two proposals (one won, $450K), matching the Consultant expectation of contributing technical write-ups; has not yet led a proposal section, which is the next-level bar."
+      },
+      {
+        "area": "Optimization",
+        "kind": "technical",
+        "vs_current_level": "exceeds",
+        "evidence": "Built a mixed-integer model that redesigned a 14-warehouse network with a projected 9% cost reduction that the client adopted - a scale and impact beyond a single defined client problem."
+      },
+      {
+        "area": "Simulation",
+        "kind": "technical",
+        "vs_current_level": "below",
+        "evidence": "Self-assessment states Jordan has 'only run models other people build' and has not designed a simulation; current-level expectation is to build simple discrete-event models independently."
+      },
+      {
+        "area": "Supply chain and logistics",
+        "kind": "technical",
+        "vs_current_level": "meets",
+        "evidence": "Applied scheduling and routing-style models to produce driver rosters for 1,200 operators, a standard application of logistics modeling to client data."
+      },
+      {
+        "area": "Tools and programming",
+        "kind": "technical",
+        "vs_current_level": "exceeds",
+        "evidence": "Packaged the scheduling model as reusable code (reruns nightly in under 10 minutes) and reviewed two analysts' model code, which is a Senior Consultant-level activity ('reviews others' model code')."
+      }
+    ],
+    "strengths": [
+      "Delivers clean, well-documented optimization models that clients can run themselves, per manager feedback on the network study.",
+      "Effective at onboarding and mentoring new analysts, with positive feedback on code reviews.",
+      "Strong technical writing that has directly supported proposal wins."
+    ],
+    "performance_summary": "Jordan had a solid year as a Consultant, taking on the lead modelling role for the first time on the warehouse network study and delivering the transit scheduling tool, though three weeks late. Jordan exceeded the business-development goal by contributing to two proposals, one of which was won, and exceeded the presentation-frequency goal, but one steering-committee presentation showed a need to tailor content to senior audiences. The one goal not met was completing an ABC Academy course, which was postponed twice.",
+    "goals": [
+      {
+        "goal": "Own the optimization model for the food-distributor network study",
+        "result": "Delivered on time; client adopted the recommended 11-warehouse plan",
+        "status": "Met"
+      },
+      {
+        "goal": "Deliver the transit driver-scheduling tool",
+        "result": "Went live in September, three weeks later than planned; now reruns nightly in under 10 minutes",
+        "status": "Met"
+      },
+      {
+        "goal": "Contribute technical writing to at least one proposal",
+        "result": "Wrote the technical approach for two proposals; one won ($450K)",
+        "status": "Exceeded"
+      },
+      {
+        "goal": "Present own work to client staff at least four times",
+        "result": "Presented six times; one steering-committee presentation went poorly",
+        "status": "Met"
+      },
+      {
+        "goal": "Complete one ABC Academy course",
+        "result": "Not done; postponed twice because of project deadlines",
+        "status": "Not met"
+      }
+    ],
+    "suggested_rating": "Meets Expectations",
+    "rating_rationale": "Jordan met or exceeded four of five goals and performed at or above Consultant-level expectations in most consulting and technical skill areas, including some technical work that exceeds the current level. However, the missed training goal, the late delivery on scheduling, the optimistic estimating pattern, and the steering-committee presentation issue are current-level gaps rather than next-level strengths, so this falls short of Exceeds Expectations.",
+    "target_requirements": [
+      {
+        "area": "Client delivery",
+        "requirement": "Runs engagements of up to about $1M; owns budget, schedule and client relationship day to day."
+      },
+      {
+        "area": "Communication",
+        "requirement": "Presents to client executives; handles difficult conversations."
+      },
+      {
+        "area": "Problem solving",
+        "requirement": "Designs the overall approach for an engagement."
+      },
+      {
+        "area": "Leadership and people",
+        "requirement": "Manages 3-6 direct reports, including their annual reviews."
+      },
+      {
+        "area": "Business development",
+        "requirement": "Leads proposals of up to about $1M; grows existing accounts."
+      },
+      {
+        "area": "Optimization",
+        "requirement": "Chooses between optimization, heuristics and simulation for an engagement; reviews all model designs."
+      },
+      {
+        "area": "Simulation",
+        "requirement": "Judges whether simulation results support a client decision."
+      },
+      {
+        "area": "Supply chain and logistics",
+        "requirement": "Links model results to client operating and financial outcomes."
+      },
+      {
+        "area": "Tools and programming",
+        "requirement": "Decides the technical stack and delivery approach for an engagement."
+      }
+    ],
+    "completed_training": [
+      "Client Communication Essentials",
+      "Structured Problem Solving"
+    ],
+    "gaps": [
+      {
+        "gap_id": "G1",
+        "skill_area": "Leadership and people",
+        "kind": "consulting",
+        "current": "Informally onboards and reviews code for two analysts, with no formal mentoring or direct-report responsibility.",
+        "needed": "A Manager formally manages 3-6 direct reports, including writing their annual reviews.",
+        "priority": "high",
+        "search_query": "first-time people manager training, formal mentoring, writing performance reviews"
+      },
+      {
+        "gap_id": "G2",
+        "skill_area": "Client delivery",
+        "kind": "consulting",
+        "current": "Owns individual workstreams but underestimated a project timeline by three weeks and has not owned a budget or client relationship.",
+        "needed": "A Manager owns an engagement's budget, schedule and day-to-day client relationship for engagements up to about $1M.",
+        "priority": "high",
+        "search_query": "project estimating and budgeting for consultants, owning client relationships, engagement management"
+      },
+      {
+        "gap_id": "G3",
+        "skill_area": "Communication",
+        "kind": "consulting",
+        "current": "Presents own work to client staff and project teams, but a steering-committee presentation to senior stakeholders went too deep into model detail and lost the audience.",
+        "needed": "A Manager presents to client executives and handles difficult conversations, tailoring content to a senior audience.",
+        "priority": "high",
+        "search_query": "executive presentation skills for consultants, communicating technical results to senior stakeholders"
+      },
+      {
+        "gap_id": "G4",
+        "skill_area": "Business development",
+        "kind": "consulting",
+        "current": "Contributes technical write-ups to proposals but has not led a proposal section or worked on account growth.",
+        "needed": "A Manager leads proposals of up to about $1M and grows existing client accounts.",
+        "priority": "medium",
+        "search_query": "leading consulting proposals, growing client accounts, proposal management training"
+      },
+      {
+        "gap_id": "G5",
+        "skill_area": "Simulation",
+        "kind": "technical",
+        "current": "Runs discrete-event simulation models built by others but has not designed a simulation study or its experiments.",
+        "needed": "A Manager judges whether simulation results support a client decision, which builds on designing simulation studies (a Senior Consultant skill Jordan has not yet reached).",
+        "priority": "medium",
+        "search_query": "discrete-event simulation study design, experiment design and output analysis training"
+      }
+    ]
+  },
+  "roadmap": {
+    "gap_plans": [
+      {
+        "gap_id": "G1",
+        "skill_area": "Leadership and people",
+        "kind": "consulting",
+        "current": "Informally onboards and reviews code for two analysts, with no formal mentoring or direct-report responsibility.",
+        "needed": "A Manager formally manages 3-6 direct reports, including writing their annual reviews.",
+        "priority": "high",
+        "search_query": "first-time people manager training, formal mentoring, writing performance reviews",
+        "recommendations": [
+          {
+            "id": "ABC-201",
+            "title": "Leading a Workstream",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": "",
+            "why": "Leading a Workstream builds the foundational people-leadership skills of planning and directing others' work before taking on formal reports."
+          },
+          {
+            "id": "ABC-220",
+            "title": "ABC Mentoring Program (as mentor)",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "",
+            "why": "The ABC Mentoring Program gives hands-on experience formally mentoring someone, a direct building block toward managing 3-6 direct reports."
+          },
+          {
+            "id": "ABC-310",
+            "title": "People Manager Foundations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 24.0,
+            "url": "",
+            "why": "People Manager Foundations is ABC's core course on formal management duties, including writing annual reviews."
+          }
+        ]
+      },
+      {
+        "gap_id": "G2",
+        "skill_area": "Client delivery",
+        "kind": "consulting",
+        "current": "Owns individual workstreams but underestimated a project timeline by three weeks and has not owned a budget or client relationship.",
+        "needed": "A Manager owns an engagement's budget, schedule and day-to-day client relationship for engagements up to about $1M.",
+        "priority": "high",
+        "search_query": "project estimating and budgeting for consultants, owning client relationships, engagement management",
+        "recommendations": [
+          {
+            "id": "ABC-301",
+            "title": "Engagement Management and Financials",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 20.0,
+            "url": "",
+            "why": "Engagement Management and Financials teaches budgeting and schedule ownership needed to run engagements up to about $1M."
+          },
+          {
+            "id": "ABC-SA-03",
+            "title": "Shadow an engagement manager",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "",
+            "why": "Shadowing an engagement manager gives direct exposure to owning the day-to-day client relationship."
+          }
+        ]
+      },
+      {
+        "gap_id": "G3",
+        "skill_area": "Communication",
+        "kind": "consulting",
+        "current": "Presents own work to client staff and project teams, but a steering-committee presentation to senior stakeholders went too deep into model detail and lost the audience.",
+        "needed": "A Manager presents to client executives and handles difficult conversations, tailoring content to a senior audience.",
+        "priority": "high",
+        "search_query": "executive presentation skills for consultants, communicating technical results to senior stakeholders",
+        "recommendations": [
+          {
+            "id": "ABC-120",
+            "title": "Writing for Clients",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 8.0,
+            "url": "",
+            "why": "Writing for Clients builds the habit of tailoring content to the reader, a first step toward tailoring for senior audiences."
+          },
+          {
+            "id": "ABC-SA-02",
+            "title": "Present at ABC Tech Talks",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": "",
+            "why": "Presenting at ABC Tech Talks gives low-stakes practice distilling technical work for a broader audience."
+          },
+          {
+            "id": "ABC-320",
+            "title": "Executive Presence and Difficult Conversations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": "",
+            "why": "Executive Presence and Difficult Conversations directly targets presenting to executives and handling tough discussions, the exact gap shown in the steering-committee feedback."
+          }
+        ]
+      },
+      {
+        "gap_id": "G4",
+        "skill_area": "Business development",
+        "kind": "consulting",
+        "current": "Contributes technical write-ups to proposals but has not led a proposal section or worked on account growth.",
+        "needed": "A Manager leads proposals of up to about $1M and grows existing client accounts.",
+        "priority": "medium",
+        "search_query": "leading consulting proposals, growing client accounts, proposal management training",
+        "recommendations": [
+          {
+            "id": "ABC-210",
+            "title": "Proposal Writing",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": "",
+            "why": "Proposal Writing teaches the structure and persuasion needed to lead a proposal section rather than just contribute write-ups."
+          },
+          {
+            "id": "ABC-SA-01",
+            "title": "Lead a proposal section",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": "",
+            "why": "Leading a proposal section is hands-on practice owning a piece of a real proposal end-to-end."
+          },
+          {
+            "id": "ABC-401",
+            "title": "Growing Client Accounts",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": "",
+            "why": "Growing Client Accounts covers the account-growth skills a Manager needs beyond individual workstream delivery."
+          }
+        ]
+      },
+      {
+        "gap_id": "G5",
+        "skill_area": "Simulation",
+        "kind": "technical",
+        "current": "Runs discrete-event simulation models built by others but has not designed a simulation study or its experiments.",
+        "needed": "A Manager judges whether simulation results support a client decision, which builds on designing simulation studies (a Senior Consultant skill Jordan has not yet reached).",
+        "priority": "medium",
+        "search_query": "discrete-event simulation study design, experiment design and output analysis training",
+        "recommendations": [
+          {
+            "id": "ABC-OR-200",
+            "title": "Simulation Modeling in Practice",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": "",
+            "why": "Simulation Modeling in Practice teaches how to design a simulation study, not just run models built by others."
+          },
+          {
+            "id": "PUB-19",
+            "title": "STAT 503: Design of Experiments",
+            "provider": "Penn State Online (open notes)",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "https://online.stat.psu.edu/stat503/",
+            "why": "STAT 503 covers design of experiments and output analysis, the core skills for judging whether simulation results support a decision."
+          },
+          {
+            "id": "PUB-03",
+            "title": "SimPy documentation and tutorials",
+            "provider": "SimPy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": "https://simpy.readthedocs.io/",
+            "why": "The SimPy tutorials build hands-on fluency constructing simulation experiments rather than only operating existing models."
+          }
+        ]
+      }
+    ],
+    "years": [
+      {
+        "year": 1,
+        "focus": "Strengthen workstream leadership, client-ready communication, and simulation tooling fundamentals",
+        "catalog_ids": [
+          "ABC-201",
+          "ABC-120",
+          "PUB-03",
+          "ABC-SA-02"
+        ],
+        "milestones": [
+          "Lead one workstream end-to-end including planning and status reporting",
+          "Present a technical topic at an internal ABC Tech Talk, tailoring it for a general audience",
+          "Rewrite one client deliverable section using client-friendly writing techniques"
+        ],
+        "items": [
+          {
+            "id": "ABC-201",
+            "title": "Leading a Workstream",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-120",
+            "title": "Writing for Clients",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 8.0,
+            "url": ""
+          },
+          {
+            "id": "PUB-03",
+            "title": "SimPy documentation and tutorials",
+            "provider": "SimPy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": "https://simpy.readthedocs.io/"
+          },
+          {
+            "id": "ABC-SA-02",
+            "title": "Present at ABC Tech Talks",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 34.0,
+        "stretch_hours_at_work": 10.0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 2,
+        "focus": "Build proposal leadership and simulation study design skills",
+        "catalog_ids": [
+          "ABC-210",
+          "ABC-SA-01",
+          "ABC-OR-200",
+          "PUB-19"
+        ],
+        "milestones": [
+          "Lead one proposal section from kickoff to submission",
+          "Design a simulation experiment plan (inputs, runs, analysis) using DOE methods",
+          "Present simulation output with a clear recommendation for a client decision"
+        ],
+        "items": [
+          {
+            "id": "ABC-210",
+            "title": "Proposal Writing",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-SA-01",
+            "title": "Lead a proposal section",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-OR-200",
+            "title": "Simulation Modeling in Practice",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": ""
+          },
+          {
+            "id": "PUB-19",
+            "title": "STAT 503: Design of Experiments",
+            "provider": "Penn State Online (open notes)",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "https://online.stat.psu.edu/stat503/"
+          }
+        ],
+        "hours_outside_work": 68.0,
+        "stretch_hours_at_work": 30.0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 3,
+        "focus": "Take on engagement financials and formal mentoring, assuming progression to Senior Consultant scope",
+        "catalog_ids": [
+          "ABC-301",
+          "ABC-220",
+          "ABC-SA-03"
+        ],
+        "milestones": [
+          "Build and track a budget for an engagement or major workstream",
+          "Formally mentor one analyst through a full review cycle via the ABC Mentoring Program",
+          "Shadow an engagement manager through at least one client financial review"
+        ],
+        "items": [
+          {
+            "id": "ABC-301",
+            "title": "Engagement Management and Financials",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 20.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-220",
+            "title": "ABC Mentoring Program (as mentor)",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-SA-03",
+            "title": "Shadow an engagement manager",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 20.0,
+        "stretch_hours_at_work": 80.0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 4,
+        "focus": "Develop executive communication and account growth skills as scope expands toward Manager-level work",
+        "catalog_ids": [
+          "ABC-320",
+          "ABC-401"
+        ],
+        "milestones": [
+          "Deliver a steering-committee style presentation tailored to a senior audience without over-explaining model detail",
+          "Identify and pursue one concrete account growth opportunity with an existing client"
+        ],
+        "items": [
+          {
+            "id": "ABC-320",
+            "title": "Executive Presence and Difficult Conversations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-401",
+            "title": "Growing Client Accounts",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 28.0,
+        "stretch_hours_at_work": 0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 5,
+        "focus": "Consolidate formal people-management practice",
+        "catalog_ids": [
+          "ABC-310"
+        ],
+        "milestones": [
+          "Write a formal performance review for at least one team member",
+          "Apply People Manager Foundations frameworks to coordinate a team of 3-6 on a project"
+        ],
+        "items": [
+          {
+            "id": "ABC-310",
+            "title": "People Manager Foundations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 24.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 24.0,
+        "stretch_hours_at_work": 0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      }
+    ],
+    "summary": "The plan sequences items by Jordan's current Consultant level first (communication basics, simulation tooling, proposal practice) and moves to Senior Consultant and then Manager-level ABC Academy courses (engagement financials, mentoring, executive presence, account growth, people management) as scope naturally expands over the five years; all min-level requirements are respected by this ordering. Every recommended item is free (ABC Academy courses/stretch assignments or free public courses), so the $500 annual budget is never touched and the paid CAP certification (PAID-01, $695) was excluded for exceeding the yearly budget on its own; Toastmasters (PAID-06) was also skipped since free alternatives fully covered the communication gap. Yearly course-and-certification hours stay well under the 192-hour annual allowance (34, 68, 20, 28, and 24 hours respectively), leaving slack for stretch assignments, which run during work time and are not counted against the hour limit.",
+    "hours_per_year_allowed": 192.0,
+    "budget_per_year": 500.0,
+    "unknown_ids": []
+  },
+  "review": {
+    "approved": true,
+    "issues": [
+      {
+        "severity": "suggestion",
+        "section": "gaps",
+        "problem": "Simulation (G5) is assessed as 'below' Jordan's current Consultant-level expectation, yet it is given only 'medium' priority, the same tier as Business development (G4), which is merely a next-level stretch rather than a current-level shortfall.",
+        "fix": "Consider raising G5 to 'high' priority, or add a note explaining why a current-level deficiency is being treated as medium priority."
+      },
+      {
+        "severity": "suggestion",
+        "section": "roadmap",
+        "problem": "The core courses for two high-priority gaps are pushed very late: Executive Presence and Difficult Conversations (G3, communication) isn't scheduled until Year 4, and People Manager Foundations (G1, leadership) isn't scheduled until Year 5, even though both gaps are flagged 'high' priority and the manager already raised the communication issue this year.",
+        "fix": "Move ABC-320 and/or ABC-310 earlier (e.g., Year 2 or 3) so the highest-priority gaps are substantively addressed sooner, keeping lower-priority items like account growth later."
+      },
+      {
+        "severity": "suggestion",
+        "section": "assessment",
+        "problem": "The same evidence (reviewing two analysts' code) is used to support a 'meets' rating for Leadership and people and an 'exceeds' rating for Tools and programming, with the latter calling it a 'Senior Consultant-level activity.' This reads as inconsistent about what level the activity actually represents.",
+        "fix": "Either cite distinct evidence for each area or add a sentence clarifying that the same action demonstrates competence in two different dimensions (people mentoring vs. technical review rigor) so the differing level calls don't look contradictory."
+      },
+      {
+        "severity": "suggestion",
+        "section": "performance",
+        "problem": "The mid-year notes record a specific commitment ('take the lead on a proposal section in the second half'), but the performance summary and goals table don't mention whether this commitment was followed up on, even though the gap analysis later states Jordan 'has not yet led a proposal section.'",
+        "fix": "Add a line to the performance summary noting this mid-year commitment wasn't completed, to make the persistence of gap G4 clearer and better grounded in the source notes."
+      },
+      {
+        "severity": "suggestion",
+        "section": "assessment",
+        "problem": "Jordan's self-assessment mentions interest in an in-house industry analytics-leadership role as an alternative to the ABC Manager track, but the packet only builds a roadmap toward the ABC ladder.",
+        "fix": "Add a brief note acknowledging the roadmap is scoped to the ABC Manager track and that some skills (e.g., executive communication, account growth) would also transfer to an industry role, or ask the employee to confirm which path to prioritize."
+      }
+    ],
+    "note_to_employee": "Overall this is a solid, well-supported packet with no factual misstatements against your resume, goals, or manager notes, and the roadmap stays within your hour and budget limits every year with gaps matched to credible training. I've flagged a few suggestions worth considering before you send it: reconsider whether Simulation should be a higher priority given it's currently rated below your own level (not just a stretch for the target role); think about moving the executive-presence and people-manager courses earlier since those are your highest-priority gaps; and tighten the evidence used for the 'code review' bullet so it doesn't read as supporting two different level judgments. None of these are blocking, so the packet is approved to send once you've had a look.",
+    "revisions": 0
+  },
+  "files": {
+    "json": "employees/E101/reviews/2026/packet.json",
+    "markdown": "employees/E101/reviews/2026/packet.md"
+  },
+  "sent_at": "2026-11-30T23:58:14+00:00"
+}

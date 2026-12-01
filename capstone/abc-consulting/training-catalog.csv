@@ -1,0 +1,54 @@
+id,title,provider,kind,cost_usd,hours,tracks,min_level,max_level,skills,url
+ABC-101,Client Communication Essentials,ABC Academy,course,0,16,all,Analyst,Consultant,Communication,
+ABC-110,Structured Problem Solving,ABC Academy,course,0,12,all,Analyst,Senior Consultant,Problem solving,
+ABC-120,Writing for Clients,ABC Academy,course,0,8,all,Analyst,Senior Consultant,Communication,
+ABC-201,Leading a Workstream,ABC Academy,course,0,16,all,Consultant,Senior Consultant,Client delivery|Leadership and people,
+ABC-210,Proposal Writing,ABC Academy,course,0,12,all,Consultant,Manager,Business development,
+ABC-220,ABC Mentoring Program (as mentor),ABC Academy,stretch assignment,0,40,all,Senior Consultant,Manager,Leadership and people,
+ABC-301,Engagement Management and Financials,ABC Academy,course,0,20,all,Senior Consultant,Manager,Client delivery,
+ABC-310,People Manager Foundations,ABC Academy,course,0,24,all,Manager,Manager,Leadership and people,
+ABC-320,Executive Presence and Difficult Conversations,ABC Academy,course,0,12,all,Manager,Senior Manager,Communication,
+ABC-401,Growing Client Accounts,ABC Academy,course,0,16,all,Manager,Senior Manager,Business development,
+ABC-410,Practice Leadership Program,ABC Academy,course,0,60,all,Senior Manager,Principal,Leadership and people|Business development,
+ABC-OR-200,Simulation Modeling in Practice,ABC Academy,course,0,16,Operations Research,Consultant,Senior Consultant,Simulation,
+ABC-OR-300,Large-Scale Optimization Clinic,ABC Academy,course,0,20,Operations Research,Senior Consultant,Manager,Optimization,
+ABC-DS-200,Production ML at ABC,ABC Academy,course,0,20,Data Science,Consultant,Senior Consultant,Production and MLOps,
+ABC-DS-300,Responsible AI Review Training,ABC Academy,course,0,8,Data Science,Senior Consultant,Manager,Machine learning|Production and MLOps,
+ABC-EC-200,Benefit-Cost Analysis for Government Clients,ABC Academy,course,0,16,Economics,Consultant,Senior Consultant,Cost-benefit and policy analysis,
+ABC-EC-300,Expert Testimony Preparation,ABC Academy,course,0,12,Economics,Manager,Principal,Econometrics|Communication,
+ABC-ST-200,Survey Design Workshop,ABC Academy,course,0,16,Statistics,Consultant,Senior Consultant,Survey design and sampling,
+ABC-ST-300,Complex Samples and Nonresponse,ABC Academy,course,0,16,Statistics,Senior Consultant,Manager,Survey design and sampling,
+ABC-SA-01,Lead a proposal section,ABC Academy,stretch assignment,0,30,all,Consultant,Senior Consultant,Business development,
+ABC-SA-02,Present at ABC Tech Talks,ABC Academy,stretch assignment,0,10,all,Analyst,Manager,Communication,
+ABC-SA-03,Shadow an engagement manager,ABC Academy,stretch assignment,0,40,all,Senior Consultant,Manager,Client delivery,
+PUB-01,Optimization Methods in Management Science (15.053),MIT OpenCourseWare,course,0,60,Operations Research,Analyst,Senior Consultant,Optimization,https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/
+PUB-02,OR-Tools guides,Google for Developers,course,0,15,Operations Research,Analyst,Senior Consultant,Optimization|Tools and programming,https://developers.google.com/optimization
+PUB-03,SimPy documentation and tutorials,SimPy,course,0,10,Operations Research,Analyst,Consultant,Simulation,https://simpy.readthedocs.io/
+PUB-04,MITx MicroMasters in Supply Chain Management (audit),MIT / edX,course,0,120,Operations Research,Consultant,Manager,Supply chain and logistics,https://micromasters.mit.edu/scm/
+PUB-05,Probabilistic Systems Analysis and Applied Probability (6.041),MIT OpenCourseWare,course,0,80,Operations Research|Data Science|Statistics,Analyst,Consultant,Statistical modelling|Simulation,https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/
+PUB-06,Linear Algebra (18.06),MIT OpenCourseWare,course,0,60,Operations Research|Data Science,Analyst,Consultant,Optimization|Machine learning,https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+PUB-07,Machine Learning Crash Course,Google for Developers,course,0,15,Data Science,Analyst,Consultant,Machine learning,https://developers.google.com/machine-learning/crash-course
+PUB-08,Practical Deep Learning for Coders,fast.ai,course,0,40,Data Science,Consultant,Senior Consultant,Machine learning,https://course.fast.ai/
+PUB-09,Kaggle Learn micro-courses (SQL and machine learning),Kaggle,course,0,20,Data Science|Economics|Statistics,Analyst,Consultant,Data engineering|Machine learning|Tools and programming,https://www.kaggle.com/learn
+PUB-10,An Introduction to Statistical Learning (book and videos),Stanford / statlearning.com,book,0,50,Data Science|Statistics|Economics,Analyst,Senior Consultant,Machine learning|Statistical modelling,https://www.statlearning.com/
+PUB-11,Made With ML (MLOps course),Made With ML,course,0,30,Data Science,Consultant,Senior Consultant,Production and MLOps,https://madewithml.com/
+PUB-12,Causal Inference: The Mixtape (online book),Scott Cunningham,book,0,40,Data Science|Economics,Consultant,Manager,Experimentation and causal inference|Econometrics,https://mixtape.scunning.com/
+PUB-13,Introduction to Econometrics with R (online book),econometrics-with-r.org,book,0,40,Economics,Analyst,Consultant,Econometrics|Tools and programming,https://www.econometrics-with-r.org/
+PUB-14,Principles of Microeconomics (14.01),MIT OpenCourseWare,course,0,50,Economics,Analyst,Consultant,Cost-benefit and policy analysis,https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/
+PUB-15,Forecasting: Principles and Practice (online book),OTexts,book,0,40,Economics|Statistics|Data Science,Analyst,Senior Consultant,Forecasting,https://otexts.com/fpp3/
+PUB-16,QuantEcon lectures,QuantEcon,course,0,40,Economics,Consultant,Senior Consultant,Econometrics|Tools and programming,https://quantecon.org/lectures/
+PUB-17,Statistics and Probability,Khan Academy,course,0,30,all,Analyst,Analyst,Statistical modelling,https://www.khanacademy.org/math/statistics-probability
+PUB-18,STAT 506: Sampling Theory and Methods,Penn State Online (open notes),course,0,40,Statistics,Consultant,Senior Consultant,Survey design and sampling,https://online.stat.psu.edu/stat506/
+PUB-19,STAT 503: Design of Experiments,Penn State Online (open notes),course,0,40,Statistics|Operations Research,Consultant,Senior Consultant,Quality and reliability|Experimentation and causal inference,https://online.stat.psu.edu/stat503/
+PUB-20,Bayes Rules! (online book),bayesrulesbook.com,book,0,40,Statistics|Data Science,Consultant,Senior Consultant,Statistical modelling,https://www.bayesrulesbook.com/
+PAID-01,Certified Analytics Professional (CAP) exam,INFORMS,certification,695,60,Operations Research|Data Science,Senior Consultant,Manager,Optimization|Machine learning|Problem solving,https://www.certifiedanalytics.org/
+PAID-02,Project Management Professional (PMP) exam,Project Management Institute,certification,575,80,all,Senior Consultant,Manager,Client delivery,https://www.pmi.org/certifications/project-management-pmp
+PAID-03,Professional Machine Learning Engineer exam,Google Cloud,certification,200,60,Data Science,Senior Consultant,Manager,Machine learning|Production and MLOps,https://cloud.google.com/learn/certification/machine-learning-engineer
+PAID-04,Professional Data Engineer exam,Google Cloud,certification,200,60,Data Science,Consultant,Senior Consultant,Data engineering,https://cloud.google.com/learn/certification/data-engineer
+PAID-05,Certified Quality Engineer (CQE) exam,ASQ,certification,500,80,Statistics|Operations Research,Senior Consultant,Manager,Quality and reliability,https://asq.org/cert/quality-engineer
+PAID-06,Toastmasters club membership (one year),Toastmasters International,course,120,50,all,Analyst,Senior Manager,Communication,https://www.toastmasters.org/
+PUB-21,Intro to Programming,Kaggle Learn,course,0,5,all,Analyst,Consultant,Tools and programming,https://www.kaggle.com/learn/intro-to-programming
+PUB-22,Python,Kaggle Learn,course,0,5,all,Analyst,Consultant,Tools and programming,https://www.kaggle.com/learn/python
+PUB-23,Pandas,Kaggle Learn,course,0,4,all,Analyst,Consultant,Tools and programming|Data engineering,https://www.kaggle.com/learn/pandas
+PUB-24,Data Cleaning,Kaggle Learn,course,0,4,all,Analyst,Consultant,Tools and programming|Data engineering,https://www.kaggle.com/learn/data-cleaning
+PUB-25,Data Visualization,Kaggle Learn,course,0,4,all,Analyst,Consultant,Tools and programming|Communication,https://www.kaggle.com/learn/data-visualization

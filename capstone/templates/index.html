@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABC Consulting – Annual Review</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">ABC</span>
+    <div>
+      <h1>Annual Review</h1>
+      <p class="sub">ABC Consulting · 2026 review cycle</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-employee" aria-selected="true" aria-controls="panel-employee">Employee</button>
+    <button role="tab" id="tab-manager" aria-selected="false" aria-controls="panel-manager">Manager</button>
+  </nav>
+</header>
+
+<p class="fiction">ABC Consulting and everyone in this tool are fictional (GBUS 562 course project).
+  <strong>Use fictional resumes only. Files here are published to GitHub.</strong></p>
+
+<main>
+  <!-- ======================= Employee ======================= -->
+  <section id="panel-employee" role="tabpanel" aria-labelledby="tab-employee">
+    <div class="layout">
+      <form id="emp-form" class="card side" novalidate>
+        <h2>Your review</h2>
+
+        <label for="emp-select">Employee</label>
+        <select id="emp-select" name="employee_id"></select>
+        <p id="emp-status" class="status-line"></p>
+
+        <fieldset>
+          <legend>Updated resume</legend>
+          <p id="resume-current" class="hint"></p>
+          <input type="file" id="resume" name="resume" accept=".pdf,.txt">
+          <p class="hint">PDF or .txt. Leave empty to keep the current one.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Self-assessment</legend>
+          <details id="sa-details" open>
+            <summary>Ten questions about your year <span id="sa-count" class="count"></span></summary>
+            <p id="sa-note" class="hint"></p>
+            <div id="sa-questions"></div>
+            <p class="hint">Questions 8–9 are feedback for your manager and are never used to judge your performance or rating.
+              Question 10 is recorded separately and is not shown to your manager.</p>
+          </details>
+          <label for="sa-file" class="inline-label">…or upload a completed self-assessment (.md / .txt)</label>
+          <input type="file" id="sa-file" name="self_assessment_file" accept=".md,.txt">
+        </fieldset>
+
+        <fieldset>
+          <legend>Where you want to be</legend>
+          <label for="target">Role you want in five years</label>
+          <input id="target" name="target_role" placeholder="e.g. Manager, or Head of Data Science at a hospital system" required>
+          <div class="row">
+            <div>
+              <label for="hours">Hours a week outside work</label>
+              <input id="hours" name="hours_per_week" type="number" min="0" max="40" step="0.5" required>
+            </div>
+            <div>
+              <label for="budget">Budget a year ($)</label>
+              <input id="budget" name="budget_per_year" type="number" min="0" step="50" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <button type="submit" id="generate" class="primary">Generate draft</button>
+        <p class="hint">Takes about 2–4 minutes; you can leave this page open while it runs.</p>
+        <p id="emp-error" class="error" role="alert" hidden></p>
+      </form>
+
+      <div class="main-col">
+        <div id="emp-progress" class="card progress" hidden></div>
+        <div id="emp-actions" class="actions" hidden>
+          <button id="send" class="primary">Send to manager</button>
+          <span id="send-note" class="status-line"></span>
+        </div>
+        <div class="doc-tabs" id="emp-doc-tabs" hidden>
+          <button data-doc="packet" aria-pressed="true">Draft packet</button>
+          <button data-doc="final" aria-pressed="false">Final review</button>
+        </div>
+        <article id="emp-doc" class="card doc"><p class="empty">Pick your employee ID, check your details and press <strong>Generate draft</strong>.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Manager ======================= -->
+  <section id="panel-manager" role="tabpanel" aria-labelledby="tab-manager" hidden>
+    <div class="layout">
+      <div class="side">
+        <div class="card">
+          <h2>Review queue</h2>
+          <ul id="queue" class="queue"></ul>
+        </div>
+
+        <form id="mgr-form" class="card" novalidate hidden>
+          <h2>Manager form</h2>
+          <p class="hint">Saved as <code>manager-form.md</code> in the employee's review folder.</p>
+
+          <label for="rating">Rating</label>
+          <select id="rating" name="rating" required></select>
+          <p id="rating-hint" class="hint"></p>
+
+          <label for="raise">Raise (%)</label>
+          <input id="raise" name="raise_pct" type="number" min="0" max="20" step="0.1" required>
+          <p id="merit-hint" class="hint"></p>
+
+          <fieldset class="radios">
+            <legend>Development plan</legend>
+            <div id="decisions"></div>
+          </fieldset>
+
+          <label for="year-comments">Comments on the past year</label>
+          <textarea id="year-comments" name="year_comments" rows="6" required></textarea>
+
+          <label for="plan-comments">Comments on the development plan</label>
+          <textarea id="plan-comments" name="plan_comments" rows="4"></textarea>
+          <p class="hint">Required for "agree with changes" or "disagree": say what should change.</p>
+
+          <button type="submit" id="finalize" class="primary">Finalize review</button>
+          <p id="mgr-error" class="error" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="main-col">
+        <div id="mgr-progress" class="card progress" hidden></div>
+        <div class="doc-tabs" id="mgr-doc-tabs" hidden>
+          <button data-doc="packet" aria-pressed="true">Employee's draft</button>
+          <button data-doc="final" aria-pressed="false">Final review</button>
+        </div>
+        <article id="mgr-doc" class="card doc"><p class="empty">Packets appear in the queue when an employee presses <strong>Send to manager</strong>.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

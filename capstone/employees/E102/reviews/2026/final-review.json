@@ -1,0 +1,660 @@
+{
+  "status": "check before sharing",
+  "finalized_at": "2026-11-30T23:46:31+00:00",
+  "model": "claude-sonnet-5",
+  "employee": {
+    "employee_id": "E102",
+    "name": "Maya Okafor",
+    "level": "Senior Consultant",
+    "track": "Data Science",
+    "manager": "Tom Brandt",
+    "manager_level": "Senior Manager",
+    "start_date": "2020-09-08",
+    "office": "Chicago, IL",
+    "review_year": 2026,
+    "fictional": true
+  },
+  "manager_form": {
+    "rating": "Meets Expectations",
+    "raise_pct": 5.0,
+    "plan_decision": "agree with changes",
+    "year_comments": "Maya's technical leadership on the readmission model was excellent, and the client's care-management team now depends on it. The bias review raised her profile with the client's model-risk committee. The bank pipeline overrun is the main concern: the data issues should have been raised with the client in writing as soon as they appeared. She has not yet led a proposal, which is the clearest gap for next year.",
+    "plan_comments": "Maya is ready for a formal direct report next year, so People Manager Foundations should move to year 1 rather than later in the plan. Please also add a project management certification in a later year to support the budget and scope work."
+  },
+  "merit_range": [
+    2.5,
+    4.0
+  ],
+  "checks": {
+    "consistent": false,
+    "summary": "The rating, comments, and plan decision all line up with the draft assessment, mid-year notes, and the employee's own suggested rating; no protected-characteristic language or promotion promises were found, and the plan changes requested match the 'agree with changes' decision.",
+    "flags": [
+      {
+        "severity": "warning",
+        "topic": "raise",
+        "source": "code",
+        "problem": "A 5% raise is outside ABC's merit range for Meets Expectations (2.5–4%).",
+        "suggestion": "Change the raise or the rating, or record practice-leader approval for an exception."
+      }
+    ]
+  },
+  "plan": {
+    "decision": "agree with changes",
+    "revised": true,
+    "changes_made": [
+      "Moved People Manager Foundations (ABC-310) from year 4 to year 1, as your manager asked, so you can begin formally managing a direct report next year.",
+      "Updated year 1 milestones to include starting formal management of a direct report using the People Manager Foundations framework.",
+      "Updated year 4 focus and milestones to remove the People Manager Foundations content (now in year 1) and instead include conducting a formal performance review for that direct report.",
+      "Added the PMP certification (PAID-02) in year 5 to support budget and scope management work, as your manager asked; this fits within the year's 144-hour limit (96 hours used) and $1,500 budget ($575 used).",
+      "Added PAID-02 as a recommendation under gap G2 (client delivery) since it reinforces engagement budget and scope management skills."
+    ]
+  },
+  "target": {
+    "role": "Head of Data Science at a hospital system",
+    "on_abc_ladder": false,
+    "abc_level": null,
+    "requirements_source": "This target role is outside ABC's career ladder, so its requirements come from Claude's general knowledge and have not been checked against a source."
+  },
+  "request": {
+    "target_role": "Head of Data Science at a hospital system",
+    "hours_per_week": 3.0,
+    "budget_per_year": 1500.0,
+    "resume_file": "resume.pdf"
+  },
+  "assessment": {
+    "skills": [
+      {
+        "area": "Client delivery",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Led a four-person workstream building the hospital readmission-risk model and kept it on schedule through deployment (resume, self-assessment). The bank pipeline was delivered but ran about 15% over budget because data-quality issues were found late (goals/results, manager notes)."
+      },
+      {
+        "area": "Communication",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Presented bias-review findings to the client's model-risk committee and presented the approach at ABC Tech Talks (resume, goals/results)."
+      },
+      {
+        "area": "Problem solving",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Structured the bias review and the readmission model build into clear workstreams; however, under-scoping of data-quality issues on the bank pipeline shows room to anticipate risk earlier (manager notes)."
+      },
+      {
+        "area": "Leadership and people",
+        "kind": "consulting",
+        "vs_current_level": "meets",
+        "evidence": "Formally mentored one analyst through the ABC Mentoring Program; mentee was promoted to Consultant (resume, goals/results, manager notes)."
+      },
+      {
+        "area": "Business development",
+        "kind": "consulting",
+        "vs_current_level": "below",
+        "evidence": "Wrote only two sections of one proposal rather than leading one, and self-reports low confidence pricing work or discussing budgets with clients (self-assessment, goals/results, manager notes)."
+      },
+      {
+        "area": "Machine learning",
+        "kind": "technical",
+        "vs_current_level": "exceeds",
+        "evidence": "Designed and ran a bias review of a claims-triage model for a client model-risk committee, and clients specifically ask for Maya by name on health care ML work (resume, manager notes)."
+      },
+      {
+        "area": "Data engineering",
+        "kind": "technical",
+        "vs_current_level": "meets",
+        "evidence": "Designed the data pipeline (dbt, Snowflake) feeding the bank's credit-risk models, though scope of data-quality issues was identified too late, contributing to the budget overrun (resume, manager notes)."
+      },
+      {
+        "area": "Experimentation and causal inference",
+        "kind": "technical",
+        "vs_current_level": "below",
+        "evidence": "Skills listed as A/B testing and only 'basic' difference-in-differences; self-assessment states she mostly learns causal inference on the job and wants to go deeper, short of the current level's expectation to design quasi-experimental approaches independently."
+      },
+      {
+        "area": "Production and MLOps",
+        "kind": "technical",
+        "vs_current_level": "meets",
+        "evidence": "Deployed the readmission-risk model to the client's Azure environment with monthly drift monitoring (resume, goals/results)."
+      }
+    ],
+    "strengths": [
+      "Strong technical leadership on health care ML work; clients request her by name",
+      "Successful formal mentoring, with the mentee promoted to Consultant",
+      "Delivered a production model used daily by the client, on schedule",
+      "Represented ABC's work publicly at ABC Tech Talks"
+    ],
+    "performance_summary": "Maya had a technically strong year, deploying the hospital readmission model to production and leading a well-received bias review that was accepted by the client's model-risk committee. Mentoring was a clear success, with her mentee promoted to Consultant, and she represented ABC's work at an internal Tech Talk. The bank pipeline was delivered but ran about 15% over budget due to late-discovered data-quality issues. Business development remains an open area: she contributed to a proposal but did not lead one, and has not yet built confidence pricing or discussing budgets with clients.",
+    "goals": [
+      {
+        "goal": "Deploy the hospital readmission model to production",
+        "result": "Deployed in May; monitoring in place; used daily by the client",
+        "status": "Met"
+      },
+      {
+        "goal": "Deliver the bank's credit-risk data pipeline within budget",
+        "result": "Delivered; about 15% over budget because data issues were found late",
+        "status": "Partially met"
+      },
+      {
+        "goal": "Lead one proposal from start to finish",
+        "result": "Wrote two sections of one proposal; did not lead one",
+        "status": "Not met"
+      },
+      {
+        "goal": "Mentor one analyst through the ABC Mentoring Program",
+        "result": "Completed; mentee promoted to Consultant",
+        "status": "Met"
+      },
+      {
+        "goal": "Present at an external conference or ABC Tech Talk",
+        "result": "Presented the bias-review approach at ABC Tech Talks",
+        "status": "Met"
+      }
+    ],
+    "suggested_rating": "Meets Expectations",
+    "rating_rationale": "Maya met the core expectations of her current level: she led a workstream to production, communicated effectively to clients and internally, and formally mentored an analyst with a strong outcome. The budget overrun and the unmet proposal-leadership goal point to development needs in business development and budget ownership, but these are largely next-level (Manager) expectations rather than shortfalls against current Senior Consultant requirements, so they are best addressed through a development plan rather than a lower rating.",
+    "target_requirements": [
+      {
+        "area": "Business development / stakeholder influence",
+        "requirement": "Leads AI strategy conversations with hospital executives, owns budget asks, and influences investment decisions, similar to ABC's Manager-level 'leads proposals, grows accounts' and Principal-level 'advises client executives on data strategy.'"
+      },
+      {
+        "area": "People leadership",
+        "requirement": "Manages a department-sized team including hiring, budgets, and formal performance management, beyond ABC's Manager benchmark of managing 3-6 direct reports."
+      },
+      {
+        "area": "Client/organizational delivery",
+        "requirement": "Owns an organization's AI/ML portfolio end-to-end, including budget and schedule, akin to ABC's Manager-level ownership of engagement budget and client relationship."
+      },
+      {
+        "area": "Machine learning direction",
+        "requirement": "Sets the organization's AI/ML direction and may represent it externally, matching ABC's Principal-level 'sets the practice's AI and machine-learning direction; speaks and publishes externally.'"
+      },
+      {
+        "area": "Production and MLOps governance",
+        "requirement": "Owns responsible-AI and model-risk governance for clinical systems, matching ABC's Principal-level 'sets ABC's responsible-AI policy' and Manager-level 'owns production readiness and model-risk review.'"
+      },
+      {
+        "area": "Experimentation and causal inference",
+        "requirement": "Advises on measurement strategy for clinical and operational decisions, matching ABC's Manager-level 'advises clients on measurement strategy.'"
+      }
+    ],
+    "completed_training": [
+      "ABC Academy: Leading a Workstream (2024)",
+      "Production ML at ABC (2023)",
+      "Microsoft Certified: Azure Data Scientist Associate (2023)",
+      "ABC Mentoring Program"
+    ],
+    "gaps": [
+      {
+        "gap_id": "G1",
+        "skill_area": "Business development",
+        "kind": "consulting",
+        "current": "Wrote sections of one proposal but has not led a proposal, and is not yet confident pricing work or discussing budgets with clients.",
+        "needed": "A Manager leads proposals of up to about $1M and grows existing accounts; a Head of Data Science must independently secure and defend budget for AI initiatives with hospital executives.",
+        "priority": "high",
+        "search_query": "leading client proposals, pricing engagements, budget negotiation for consultants"
+      },
+      {
+        "gap_id": "G2",
+        "skill_area": "Client delivery",
+        "kind": "consulting",
+        "current": "Led a workstream successfully but one engagement ran 15% over budget because data-quality risk was surfaced late rather than flagged to the client early.",
+        "needed": "A Manager owns an engagement's budget, schedule and client relationship day to day; a Head of Data Science owns a department's budget and risk escalation end-to-end.",
+        "priority": "high",
+        "search_query": "engagement budget management, early risk escalation, scope management for project leads"
+      },
+      {
+        "gap_id": "G3",
+        "skill_area": "Leadership and people",
+        "kind": "consulting",
+        "current": "Has informally mentored one analyst successfully but has not yet managed a direct report formally or run performance reviews.",
+        "needed": "A Manager formally manages 3-6 direct reports including annual reviews; a Head of Data Science leads and develops a full department.",
+        "priority": "medium",
+        "search_query": "first-time people manager training, conducting performance reviews, team leadership for technical leads"
+      },
+      {
+        "gap_id": "G4",
+        "skill_area": "Experimentation and causal inference",
+        "kind": "technical",
+        "current": "Uses A/B testing and only basic difference-in-differences, learned mostly on the job, per her own assessment.",
+        "needed": "Senior Consultant level requires designing experiments and using quasi-experimental methods confidently; a Head of Data Science is expected to advise on measurement strategy and be seen as a credible expert in evidence-based decisions.",
+        "priority": "medium",
+        "search_query": "causal inference methods for data scientists, quasi-experimental design training"
+      },
+      {
+        "gap_id": "G5",
+        "skill_area": "Production and MLOps",
+        "kind": "technical",
+        "current": "Deploys and monitors individual models in a single client environment with drift monitoring.",
+        "needed": "A Manager owns production readiness and model-risk review across engagements; a Head of Data Science sets organization-wide responsible-AI and model governance policy for clinical systems.",
+        "priority": "medium",
+        "search_query": "model risk governance healthcare AI, responsible AI policy for data science leaders"
+      }
+    ]
+  },
+  "roadmap": {
+    "gap_plans": [
+      {
+        "gap_id": "G1",
+        "skill_area": "Business development",
+        "kind": "consulting",
+        "current": "Wrote sections of one proposal but has not led a proposal, and is not yet confident pricing work or discussing budgets with clients.",
+        "needed": "A Manager leads proposals of up to about $1M and grows existing accounts; a Head of Data Science must independently secure and defend budget for AI initiatives with hospital executives.",
+        "priority": "high",
+        "search_query": "leading client proposals, pricing engagements, budget negotiation for consultants",
+        "recommendations": [
+          {
+            "id": "ABC-SA-01",
+            "title": "Lead a proposal section",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": "",
+            "why": "Gives hands-on experience leading a real proposal section, directly building the proposal-leadership skill needed before independently securing budget."
+          },
+          {
+            "id": "ABC-210",
+            "title": "Proposal Writing",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": "",
+            "why": "Teaches structured proposal writing, the foundation for crafting and defending budget asks."
+          },
+          {
+            "id": "ABC-401",
+            "title": "Growing Client Accounts",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": "",
+            "why": "Covers account growth tactics, which mirrors the executive-level budget-growth conversations a Head of Data Science must have with hospital leaders."
+          }
+        ]
+      },
+      {
+        "gap_id": "G2",
+        "skill_area": "Client delivery",
+        "kind": "consulting",
+        "current": "Led a workstream successfully but one engagement ran 15% over budget because data-quality risk was surfaced late rather than flagged to the client early.",
+        "needed": "A Manager owns an engagement's budget, schedule and client relationship day to day; a Head of Data Science owns a department's budget and risk escalation end-to-end.",
+        "priority": "high",
+        "search_query": "engagement budget management, early risk escalation, scope management for project leads",
+        "recommendations": [
+          {
+            "id": "ABC-301",
+            "title": "Engagement Management and Financials",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 20.0,
+            "url": "",
+            "why": "Directly teaches engagement budget, schedule and risk-escalation ownership, the core gap identified."
+          },
+          {
+            "id": "ABC-SA-03",
+            "title": "Shadow an engagement manager",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "",
+            "why": "Shadowing an engagement manager gives real practice spotting and escalating risk early, addressing the budget-overrun root cause."
+          },
+          {
+            "id": "PAID-02",
+            "title": "Project Management Professional (PMP) exam",
+            "provider": "Project Management Institute",
+            "kind": "certification",
+            "cost_usd": 575.0,
+            "hours": 80.0,
+            "url": "https://www.pmi.org/certifications/project-management-pmp",
+            "why": "The PMP certification builds formal project management discipline in scope, schedule and budget control, reinforcing the engagement-ownership skills this gap requires, as requested by your manager."
+          }
+        ]
+      },
+      {
+        "gap_id": "G3",
+        "skill_area": "Leadership and people",
+        "kind": "consulting",
+        "current": "Has informally mentored one analyst successfully but has not yet managed a direct report formally or run performance reviews.",
+        "needed": "A Manager formally manages 3-6 direct reports including annual reviews; a Head of Data Science leads and develops a full department.",
+        "priority": "medium",
+        "search_query": "first-time people manager training, conducting performance reviews, team leadership for technical leads",
+        "recommendations": [
+          {
+            "id": "ABC-SA-02",
+            "title": "Present at ABC Tech Talks",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": "",
+            "why": "Presenting at Tech Talks builds visible leadership presence and communication skill as a stepping stone to managing others."
+          },
+          {
+            "id": "ABC-310",
+            "title": "People Manager Foundations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 24.0,
+            "url": "",
+            "why": "People Manager Foundations covers formal direct-report management and performance reviews, the exact gap described, and is now scheduled in year 1 since Maya will take on a direct report sooner."
+          },
+          {
+            "id": "ABC-320",
+            "title": "Executive Presence and Difficult Conversations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": "",
+            "why": "Builds executive presence and difficult-conversation skills needed to lead a department, not just mentor informally."
+          }
+        ]
+      },
+      {
+        "gap_id": "G4",
+        "skill_area": "Experimentation and causal inference",
+        "kind": "technical",
+        "current": "Uses A/B testing and only basic difference-in-differences, learned mostly on the job, per her own assessment.",
+        "needed": "Senior Consultant level requires designing experiments and using quasi-experimental methods confidently; a Head of Data Science is expected to advise on measurement strategy and be seen as a credible expert in evidence-based decisions.",
+        "priority": "medium",
+        "search_query": "causal inference methods for data scientists, quasi-experimental design training",
+        "recommendations": [
+          {
+            "id": "ABC-110",
+            "title": "Structured Problem Solving",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": "",
+            "why": "Strengthens structured problem framing, which supports designing rigorous experiments and advising on measurement strategy."
+          },
+          {
+            "id": "PUB-12",
+            "title": "Causal Inference: The Mixtape (online book)",
+            "provider": "Scott Cunningham",
+            "kind": "book",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "https://mixtape.scunning.com/",
+            "why": "Free, in-depth coverage of quasi-experimental methods (diff-in-diff, IV, RDD) to move beyond basic on-the-job knowledge."
+          }
+        ]
+      },
+      {
+        "gap_id": "G5",
+        "skill_area": "Production and MLOps",
+        "kind": "technical",
+        "current": "Deploys and monitors individual models in a single client environment with drift monitoring.",
+        "needed": "A Manager owns production readiness and model-risk review across engagements; a Head of Data Science sets organization-wide responsible-AI and model governance policy for clinical systems.",
+        "priority": "medium",
+        "search_query": "model risk governance healthcare AI, responsible AI policy for data science leaders",
+        "recommendations": [
+          {
+            "id": "ABC-DS-300",
+            "title": "Responsible AI Review Training",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 8.0,
+            "url": "",
+            "why": "ABC's own Responsible AI Review Training gives a ready-made governance framework directly applicable to clinical model-risk policy, the core of this gap."
+          },
+          {
+            "id": "PUB-11",
+            "title": "Made With ML (MLOps course)",
+            "provider": "Made With ML",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": "https://madewithml.com/",
+            "why": "Free MLOps course builds the production-ownership and operational rigor needed to move from single-environment deployment to organization-wide, auditable practices that underpin responsible-AI governance."
+          }
+        ]
+      }
+    ],
+    "years": [
+      {
+        "year": 1,
+        "focus": "Build proposal leadership, engagement financial ownership, and early people management",
+        "catalog_ids": [
+          "ABC-210",
+          "ABC-SA-01",
+          "ABC-301",
+          "ABC-SA-03",
+          "ABC-310"
+        ],
+        "milestones": [
+          "Lead one proposal section from kickoff to submission",
+          "Track and present an engagement's budget and flag one risk to the client early",
+          "Shadow an engagement manager through a full project cycle",
+          "Begin formally managing a direct report, applying the People Manager Foundations framework to a first check-in and goal-setting conversation"
+        ],
+        "items": [
+          {
+            "id": "ABC-210",
+            "title": "Proposal Writing",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-SA-01",
+            "title": "Lead a proposal section",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-301",
+            "title": "Engagement Management and Financials",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 20.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-SA-03",
+            "title": "Shadow an engagement manager",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-310",
+            "title": "People Manager Foundations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 24.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 56.0,
+        "stretch_hours_at_work": 70.0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 2,
+        "focus": "Deepen causal inference and structured problem solving",
+        "catalog_ids": [
+          "PUB-12",
+          "ABC-110",
+          "ABC-SA-02"
+        ],
+        "milestones": [
+          "Apply a quasi-experimental method (e.g., difference-in-differences or instrumental variables) to a live client dataset",
+          "Present causal inference findings at an ABC Tech Talk"
+        ],
+        "items": [
+          {
+            "id": "PUB-12",
+            "title": "Causal Inference: The Mixtape (online book)",
+            "provider": "Scott Cunningham",
+            "kind": "book",
+            "cost_usd": 0.0,
+            "hours": 40.0,
+            "url": "https://mixtape.scunning.com/"
+          },
+          {
+            "id": "ABC-110",
+            "title": "Structured Problem Solving",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": ""
+          },
+          {
+            "id": "ABC-SA-02",
+            "title": "Present at ABC Tech Talks",
+            "provider": "ABC Academy",
+            "kind": "stretch assignment",
+            "cost_usd": 0.0,
+            "hours": 10.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 52.0,
+        "stretch_hours_at_work": 10.0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 3,
+        "focus": "Strengthen production ownership and responsible AI practice",
+        "catalog_ids": [
+          "ABC-DS-300",
+          "PUB-11"
+        ],
+        "milestones": [
+          "Complete the Responsible AI Review checklist on one in-flight model",
+          "Build and document an MLOps pipeline exercise from the Made With ML course"
+        ],
+        "items": [
+          {
+            "id": "ABC-DS-300",
+            "title": "Responsible AI Review Training",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 8.0,
+            "url": ""
+          },
+          {
+            "id": "PUB-11",
+            "title": "Made With ML (MLOps course)",
+            "provider": "Made With ML",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 30.0,
+            "url": "https://madewithml.com/"
+          }
+        ],
+        "hours_outside_work": 38.0,
+        "stretch_hours_at_work": 0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 4,
+        "focus": "Strengthen executive communication and difficult conversations",
+        "catalog_ids": [
+          "ABC-320"
+        ],
+        "milestones": [
+          "Practice a difficult client or team conversation and gather peer feedback",
+          "Conduct a formal performance review for the direct report taken on in year 1"
+        ],
+        "items": [
+          {
+            "id": "ABC-320",
+            "title": "Executive Presence and Difficult Conversations",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 12.0,
+            "url": ""
+          }
+        ],
+        "hours_outside_work": 12.0,
+        "stretch_hours_at_work": 0,
+        "cost_usd": 0.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      },
+      {
+        "year": 5,
+        "focus": "Consolidate account growth, project management discipline, and reinforce governance practice",
+        "catalog_ids": [
+          "ABC-401",
+          "PAID-02"
+        ],
+        "milestones": [
+          "Lead a growth conversation that expands scope with an existing account",
+          "Review and update the responsible-AI checklist used in Year 3 against a new clinical use case",
+          "Complete the PMP certification exam to formalize scope, schedule and budget management skills"
+        ],
+        "items": [
+          {
+            "id": "ABC-401",
+            "title": "Growing Client Accounts",
+            "provider": "ABC Academy",
+            "kind": "course",
+            "cost_usd": 0.0,
+            "hours": 16.0,
+            "url": ""
+          },
+          {
+            "id": "PAID-02",
+            "title": "Project Management Professional (PMP) exam",
+            "provider": "Project Management Institute",
+            "kind": "certification",
+            "cost_usd": 575.0,
+            "hours": 80.0,
+            "url": "https://www.pmi.org/certifications/project-management-pmp"
+          }
+        ],
+        "hours_outside_work": 96.0,
+        "stretch_hours_at_work": 0,
+        "cost_usd": 575.0,
+        "over_hours": false,
+        "over_budget": false,
+        "repeated_ids": []
+      }
+    ],
+    "summary": "All items remain free ABC Academy courses, stretch assignments and public resources except for the Year 5 PMP certification, which uses $575 of the $1,500 annual budget (all other years remain at $0). Hours stay within the 144-hour annual limit in every year, with Year 1 now the heaviest at 126 hours (after adding People Manager Foundations) and Year 5 at 96 hours (after adding the PMP exam). People Manager Foundations was moved from Year 4 to Year 1 so Maya can begin formally managing a direct report next year, as her manager requested. A PMP certification was added in Year 5 to reinforce the budget and scope management skills built in Years 1-2, fitting within both the hours and budget limits. The plan still sequences high-priority business-development, delivery, and now early people-leadership skills first, followed by technical depth in experimentation and MLOps/governance, executive communication, and ending with account-growth practice, governance refresh, and formal project management certification.",
+    "hours_per_year_allowed": 144.0,
+    "budget_per_year": 1500.0,
+    "unknown_ids": []
+  },
+  "packet_generated_at": "2026-11-30T23:34:54+00:00",
+  "files": {
+    "json": "employees/E102/reviews/2026/final-review.json",
+    "markdown": "employees/E102/reviews/2026/final-review.md"
+  }
+}

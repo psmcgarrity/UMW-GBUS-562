@@ -1,0 +1,8 @@
+PASS  T02 Role outside ABC (E102 -> Head of Data Science at a hospital system, 3 h/wk, $1,500/yr)
+      rating suggested Meets Expectations; 6 gaps; reviewer not approved; hours/yr 12/20/36/48/140 (limit 144); cost/yr $0/$0/$0/$0/$0; 213 s, $0.31
+PASS  T08 Raise outside merit range (manager on T02: Meets Expectations, 5%, agree)
+      status check before sharing; 1 warning(s) [raise/guardrail]; 0 note(s); plan kept; 16 s, $0.03
+
+2 of 2 passed
+Claude time 3.8 min (wall clock 3.8 min); 56,479 input + 21,842 output tokens, about $0.33
+Model claude-sonnet-5; effort {'assessor': 'medium', 'planner': 'medium', 'reviewer': 'medium', 'checker': 'medium', 'reviser': 'medium'}; run started 2026-12-01T00:43:11+00:00
