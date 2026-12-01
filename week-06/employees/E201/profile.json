@@ -1,0 +1,14 @@
+{
+  "employee_id": "E201",
+  "name": "Ethan Mercer",
+  "level": "Analyst",
+  "track": "Data Science",
+  "manager": "Laura Chen",
+  "manager_level": "Senior Consultant",
+  "start_date": "2025-11-17",
+  "office": "Chicago, IL",
+  "years_of_experience": 1,
+  "review_year": 2026,
+  "test_case": "T1",
+  "fictional": true
+}

@@ -1,0 +1,28 @@
+RAFAEL ORTEGA
+Washington, DC | rafael.ortega@example.com | (FICTIONAL PERSON - COURSE PROJECT - TEST CASE T2)
+
+SUMMARY
+Economist with 10 years of experience leading regulatory and economic impact work for federal
+and state agencies. Outperfomed metrics by 150% in the most recent review year.
+
+EXPERIENCE
+ABC Consulting, Washington, DC
+Principal, Economics Practice                                      Jan 2025 - present
+- Leads the practice's transportation and energy portfolio (about 25 staff).
+- Sets methods for regulatory impact analyses across six engagements.
+Senior Manager, Economics Practice                                 Jan 2022 - Dec 2024
+- Oversaw a $3M regulatory analysis program; won two new agency clients.
+Manager, Economics Practice                                        Jan 2019 - Dec 2021
+- Ran benefit-cost engagements of up to $1M; managed five direct reports.
+Consultant, Economics Practice                                     Nov 2016 - Dec 2018
+- Built econometric and forecasting models in Stata and R.
+
+EDUCATION
+Ph.D. Economics, Eastbrook University (fictional)                              2016
+B.A. Economics, Hillcrest College (fictional)                                  2010
+
+SKILLS
+Econometrics, benefit-cost and regulatory impact analysis, forecasting, Stata, R
+
+PUBLICATIONS AND TALKS
+Three conference presentations on regulatory economics (fictional), 2023-2026

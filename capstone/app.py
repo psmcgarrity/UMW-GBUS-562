@@ -24,9 +24,19 @@ import anthropic
 import markdown
 from flask import Flask, abort, jsonify, render_template, request
 
+import guardrails
 import pipeline
 
 app = Flask(__name__)
+
+
+def raise_request_error(text: str) -> str | None:
+    """The message refusing a self-assessment that asks for a specific raise, or None."""
+    asks = guardrails.raise_requests(text)
+    if not asks:
+        return None
+    return ("The self-assessment can't ask for a specific raise. Raises are set by your manager using ABC's "
+            f"merit table. Please remove: \"{asks[0]}\"")
 app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # 5 MB uploads
 
 STEP_LABELS = {
@@ -221,6 +231,8 @@ def generate(employee_id):
             return jsonify(error="The self-assessment file must be .md or .txt."), 400
         # A question-10 answer in an uploaded file is moved to its separate record.
         text, q10 = pipeline.strip_recommend_answer(sa_file.read().decode("utf-8", errors="replace"))
+        if (msg := raise_request_error(text)):
+            return jsonify(error=msg), 400
         (folder / "self-assessment.md").write_text(text, encoding="utf-8")
         if q10 in {"1", "2", "3", "4", "5"}:
             pipeline.record_recommend_score(profile, q10)
@@ -232,6 +244,9 @@ def generate(employee_id):
                 pipeline.check_self_assessment(answers)
             except pipeline.ReviewError as e:
                 return jsonify(error=str(e)), 400
+            for n, a in answers.items():
+                if n != pipeline.RECOMMEND_Q and (msg := raise_request_error(a)):
+                    return jsonify(error=f"Question {n}: {msg}"), 400
             (folder / "self-assessment.md").write_text(pipeline.self_assessment_text(profile, answers), encoding="utf-8")
             pipeline.record_recommend_score(profile, answers[pipeline.RECOMMEND_Q])
         elif not (folder / "self-assessment.md").exists():

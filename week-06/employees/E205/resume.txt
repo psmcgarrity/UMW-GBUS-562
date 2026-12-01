@@ -1,0 +1,30 @@
+THOMAS BRENNAN
+Atlanta, GA | thomas.brennan@example.com | (FICTIONAL PERSON - COURSE PROJECT - TEST CASE T5)
+
+SUMMARY
+Operations research leader with 20 years of experience in supply-chain and logistics analytics,
+in industry and consulting.
+
+EXPERIENCE
+ABC Consulting, Atlanta, GA
+Senior Manager, Operations Research Practice                       Jan 2021 - present
+- Oversees four supply-chain engagements for commercial clients.
+- Mentors 2 analysts on a daily basis.
+Manager, Operations Research Practice                              Jan 2016 - Dec 2020
+- Ran network-design and inventory engagements of up to $1M.
+Senior Consultant, Operations Research Practice                    Mar 2012 - Dec 2015
+- Led scheduling and simulation workstreams.
+
+Southfield Distribution (fictional), Atlanta, GA
+Supply Chain Analyst, then Analytics Lead                          Nov 2006 - Feb 2012
+- Built inventory and routing models for a regional distributor.
+
+EDUCATION
+M.S. Operations Research, Peachtree Institute (fictional)                      2006
+B.S. Industrial Engineering, Peachtree Institute (fictional)                   2004
+
+SKILLS
+Network design, inventory optimization, simulation, Python, Gurobi, SQL
+
+CERTIFICATIONS AND TRAINING
+Certified Analytics Professional (CAP), 2015

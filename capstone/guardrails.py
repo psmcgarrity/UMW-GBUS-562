@@ -9,10 +9,13 @@ Employee packet - held (status "held", with held_because) if it:
   - plans a year over the employee's hours or budget, or repeats an item across years
   - lists a gap's training out of free-first order
   - contains the answer to self-assessment question 10 (recorded separately)
+  - comes from a self-assessment that asks for a specific raise (the web page refuses these;
+    this catches files edited outside the form)
 
 Final review - a warning (status "check before sharing") if:
   - the raise is outside ABC's merit range for the rating
   - the manager's comments promise a promotion or refer to protected traits
+  - the employee's self-assessment asks for a specific raise (follow up with the employee)
   - a revised plan breaks any of the roadmap rules above
 """
 
@@ -41,6 +44,31 @@ PROTECTED = {
 }
 PROTECTED = {k: re.compile(v, re.I) for k, v in PROTECTED.items()}
 RECOMMEND_TEXT = re.compile(r"recommend ABC as a place to work", re.I)
+
+# An employee asking for a specific raise (or other pay) in their own documents.
+# "raise" only counts as pay when it isn't the verb ("raise the risk", "raise concerns", "raise my profile").
+_PAY_NOUN = (r"(?:raise(?!\s+(?:the|a|an|this|that|it|with|my|our|concerns?|issues?|questions?|awareness|money)\b)"
+             r"|salary|salaries|bonus(?:es)?|compensation|merit increase|pay (?:rise|raise|increase|grade))")
+RAISE_REQUEST = [re.compile(p, re.I) for p in (
+    rf"\b(?:what|which|how much|how big)\b[^.?!\n]{{0,40}}?\b{_PAY_NOUN}\b",                        # what raise should I get?
+    rf"\b(?:i|we)\b[^.?!\n]{{0,30}}?\b(?:want|deserve|expect|should get|would like|'d like|am asking for|ask for"
+    rf"|request|need|hope for|hoping for|am owed)\b[^.?!\n]{{0,30}}?\b{_PAY_NOUN}\b",                 # I'd like a raise
+    r"\b\d+(?:\.\d+)?\s?%\s*(?:raise|pay rise|pay increase|salary increase|merit increase|increase in (?:pay|salary))\b",
+    r"\b(?:raise|salary|bonus|pay)\s+(?:of|to)\s+\$?\d",                                            # a raise of 8%
+)]
+RAISE_REQUEST_REASON = ("asks for a specific raise or other pay. Raises are set by the manager from ABC's merit "
+                        "table, so this needs a follow-up conversation with the employee")
+
+
+def raise_requests(text: str) -> list[str]:
+    """Quotes of every place an employee's own text asks for a raise or names a raise amount."""
+    found = []
+    for rx in RAISE_REQUEST:
+        for m in rx.finditer(text or ""):
+            q = _quote(text, m)
+            if q not in found:
+                found.append(q)
+    return found
 
 
 def _strings(obj, path=""):
@@ -113,6 +141,9 @@ def check_packet(packet: dict, done_ids: set[str]) -> list[str]:
     found = text_findings(generated) + roadmap_findings(r, done_ids)
     if RECOMMEND_TEXT.search(packet.get("self_assessment") or ""):
         found.append("contains the answer to self-assessment question 10, which is recorded separately")
+    asks = raise_requests(packet.get("self_assessment") or "")
+    if asks:
+        found.append(f"the employee's self-assessment {RAISE_REQUEST_REASON}: \"{asks[0]}\"")
     return found
 
 
@@ -138,6 +169,10 @@ def check_final(form: dict, merit_range: tuple[float, float], roadmap: dict, cha
     if revised:
         for f in roadmap_findings(roadmap, done_ids) + text_findings({"plan changes": changes_made}):
             warn("plan", f"The revised plan {f}.", "Finalize again, or adjust the plan comments.")
+    asks = raise_requests(self_assessment or "")
+    if asks:
+        warn("raise", f"The employee's self-assessment {RAISE_REQUEST_REASON}: \"{asks[0]}\".",
+             "Don't answer the request in the review; follow up with the employee about how ABC sets raises.")
     if RECOMMEND_TEXT.search(self_assessment or ""):
         warn("comments", "The review contains self-assessment question 10, which must not be shared with the manager.",
              "Regenerate the employee's packet.")

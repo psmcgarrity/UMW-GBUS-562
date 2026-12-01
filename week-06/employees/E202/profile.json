@@ -1,0 +1,14 @@
+{
+  "employee_id": "E202",
+  "name": "Rafael Ortega",
+  "level": "Principal",
+  "track": "Economics",
+  "manager": "Gloria Nakamura",
+  "manager_level": "Partner",
+  "start_date": "2016-11-07",
+  "office": "Washington, DC",
+  "years_of_experience": 10,
+  "review_year": 2026,
+  "test_case": "T2",
+  "fictional": true
+}

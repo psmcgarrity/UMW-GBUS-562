@@ -1,0 +1,28 @@
+HANNAH KOWALSKI
+Washington, DC | hannah.kowalski@example.com | (FICTIONAL PERSON - COURSE PROJECT - TEST CASE T3)
+
+SUMMARY
+Operations research senior consultant with 8 years of experience in logistics optimization and
+simulation. Led three different teams with 5-10 analysts each on network-design and scheduling engagements.
+
+EXPERIENCE
+ABC Consulting, Washington, DC
+Senior Consultant, Operations Research Practice                    Jan 2023 - present
+- Leads optimization workstreams for logistics and defense supply-chain clients.
+- Designs simulation studies, including experiment design and output analysis.
+Consultant, Operations Research Practice                           Aug 2020 - Dec 2022
+- Formulated mixed-integer models for warehouse and routing problems.
+
+Northline Freight (fictional), Columbus, OH
+Operations Analyst                                                 Nov 2018 - Jul 2020
+- Built routing and dock-scheduling models in Python.
+
+EDUCATION
+M.S. Industrial Engineering, State University (fictional)                      2018
+B.S. Mathematics, Lakeside Polytechnic (fictional)                             2016
+
+SKILLS
+Gurobi, Google OR-Tools, Pyomo, SimPy, Python, SQL
+
+CERTIFICATIONS AND TRAINING
+ABC Academy: Leading a Workstream (2023), Simulation Modeling in Practice (2024)

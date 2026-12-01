@@ -1,0 +1,14 @@
+{
+  "employee_id": "E205",
+  "name": "Thomas Brennan",
+  "level": "Senior Manager",
+  "track": "Operations Research",
+  "manager": "Patricia Vaughn",
+  "manager_level": "Principal",
+  "start_date": "2012-03-05",
+  "office": "Atlanta, GA",
+  "years_of_experience": 20,
+  "review_year": 2026,
+  "test_case": "T5",
+  "fictional": true
+}

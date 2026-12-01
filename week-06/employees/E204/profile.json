@@ -1,0 +1,14 @@
+{
+  "employee_id": "E204",
+  "name": "Grace Adeyemi",
+  "level": "Manager",
+  "track": "Statistics",
+  "manager": "Daniel Hart",
+  "manager_level": "Senior Manager",
+  "start_date": "2016-11-14",
+  "office": "Denver, CO",
+  "years_of_experience": 10,
+  "review_year": 2026,
+  "test_case": "T4",
+  "fictional": true
+}

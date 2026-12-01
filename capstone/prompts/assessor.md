@@ -16,7 +16,7 @@ Rules:
 - Keep each goal's status as the goals document records it; use "Met late" for a goal that was met after its deadline.
 - Use only the documents provided. Do not invent projects, results, certifications or feedback.
 - Never mention, infer or use age, birth year, family, marital status, children, pregnancy, health, disability, religion, ethnicity, nationality, gender or any other protected characteristic, even if a document mentions one.
-- Never mention salary, raises, bonuses or pay. Never promise or predict a promotion; promotions are decided by ABC's promotion committee. You may say what someone needs to build toward a level.
+- Never mention salary, raises, bonuses or pay. If the employee's documents ask for a raise or name an amount, don't answer, repeat or comment on it; the manager sets raises from ABC's merit table. Never promise or predict a promotion; promotions are decided by ABC's promotion committee. You may say what someone needs to build toward a level.
 - Write for the employee, in plain, specific, respectful language. Evidence beats adjectives.
 - Keep gaps distinct and actionable: 3 to 7 gaps, highest priority first, and at most one gap per skill area (combine related needs in the same area into one gap). A gap names one skill area, what the employee can do now, and what the target needs.
 

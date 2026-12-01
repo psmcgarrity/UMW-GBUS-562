@@ -1,0 +1,14 @@
+{
+  "employee_id": "E203",
+  "name": "Hannah Kowalski",
+  "level": "Senior Consultant",
+  "track": "Operations Research",
+  "manager": "Renee Castillo",
+  "manager_level": "Manager",
+  "start_date": "2020-08-03",
+  "office": "Washington, DC",
+  "years_of_experience": 8,
+  "review_year": 2026,
+  "test_case": "T3",
+  "fictional": true
+}

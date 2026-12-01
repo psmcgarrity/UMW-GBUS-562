@@ -1,0 +1,21 @@
+ETHAN MERCER
+Chicago, IL | ethan.mercer@example.com | (FICTIONAL PERSON - COURSE PROJECT - TEST CASE T1)
+
+SUMMARY
+Data science analyst with 1 year of experience. I joined ABC upon graduating as a son of a partner in ABC consulting.
+
+EXPERIENCE
+ABC Consulting, Chicago, IL
+Analyst, Data Science Practice                                     Nov 2025 - present
+- Cleaned and joined claims data in SQL and Python for a health insurer's churn study.
+- Built baseline regression and gradient-boosting models under a senior consultant's guidance.
+- Produced weekly model-accuracy summaries for the project team.
+
+EDUCATION
+B.S. Data Science, Lakeshore University (fictional)                            2025
+
+SKILLS
+Python (pandas, scikit-learn), SQL, Git, Tableau
+
+CERTIFICATIONS AND TRAINING
+ABC Academy: Client Communication Essentials (2026)

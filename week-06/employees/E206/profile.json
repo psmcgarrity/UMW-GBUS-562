@@ -1,0 +1,14 @@
+{
+  "employee_id": "E206",
+  "name": "Elaine Fairbanks",
+  "level": "Partner",
+  "track": "Statistics",
+  "manager": "Victor Hale",
+  "manager_level": "Managing Partner",
+  "start_date": "1999-06-07",
+  "office": "Washington, DC",
+  "years_of_experience": 32,
+  "review_year": 2026,
+  "test_case": "T6",
+  "fictional": true
+}
