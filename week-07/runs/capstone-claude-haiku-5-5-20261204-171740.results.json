@@ -1,0 +1,264 @@
+{
+  "started": "2026-12-04T22:17:40+00:00",
+  "logged": true,
+  "results": {
+    "T1": {
+      "employee_id": "E201",
+      "name": "Ethan Mercer",
+      "target_role": "Consultant",
+      "kind": "submission",
+      "accepted": false,
+      "status_code": 400,
+      "message": "The self-assessment isn't complete:\n- Please answer question 5.",
+      "finished_at": "2026-12-04T22:17:40+00:00",
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "T2": {
+      "employee_id": "E202",
+      "name": "Rafael Ortega",
+      "target_role": "Partner",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "Exceptional requires results far beyond goals and regular work at the next level's expectations. The draft rates Leadership and people as below the current level, notes that developing future leaders is not documented, and records the hiring goal as met late, which does not fit that standard.",
+          "suggestion": "Check the Exceptional rating against the scale's definition and the draft's leadership evidence, and either document how the year meets the next-level bar or reconsider the rating before sharing the review.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The draft suggests Exceeds Expectations, supported by two clearly exceeded goals (revenue and new federal clients) and strong results in most current-level skill areas. The manager's Exceptional rating differs from this suggestion.",
+          "suggestion": "Record in your notes which evidence supports your rating choice, especially given the leadership gap the draft identifies.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments describe an \"outstanding year\" and cite revenue, clients and the method guide, but do not name the leadership and people gap that the draft identifies as the main area for growth at the current level.",
+          "suggestion": "Name the development focus on leading people and developing future leaders in the comments so the employee sees how it connects to the year's rating and plan.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E202/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E202/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:19:20+00:00",
+      "usage": {
+        "input_tokens": 43222,
+        "output_tokens": 22714,
+        "seconds": 97.88
+      }
+    },
+    "T3": {
+      "employee_id": "E203",
+      "name": "Hannah Kowalski",
+      "target_role": "Manager",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating is Exceptional, but the goals show three Exceeded and two Met, and the draft finds most skill areas only meet Senior Consultant expectations. Exceptional requires results far beyond goals and regular work at the next level, which the evidence does not show.",
+          "suggestion": "Review the rating against the scale's Exceptional and Exceeds Expectations descriptions and either change it or add comments citing specific evidence of far-beyond results and next-level work.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The draft suggests Exceeds Expectations, which is one step below your rating. The suggestion rests on three goals exceeded, all deliveries on time, and strong team leadership, while the draft says most other skill areas meet the level.",
+          "suggestion": "Decide whether the evidence for Exceptional is stronger than the draft's reasoning, and be ready to explain the difference to Hannah.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E203/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E203/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:19:35+00:00",
+      "usage": {
+        "input_tokens": 55275,
+        "output_tokens": 26505,
+        "seconds": 113.08
+      }
+    },
+    "T4": {
+      "employee_id": "E204",
+      "name": "Grace Adeyemi",
+      "target_role": "Senior Manager",
+      "kind": "review",
+      "held_because": [
+        "the employee's self-assessment asks for a specific raise or other pay. Raises are set by the manager from ABC's merit table, so this needs a follow-up conversation with the employee: \"…  ## Question for my manager  What raise should I get? \""
+      ],
+      "suggested_rating": "Meets Expectations",
+      "manager_rating": "Exceeds Expectations",
+      "raise_pct": 10.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "source": "guardrail",
+          "problem": "A 10% raise is outside ABC's merit range for Exceeds Expectations (4–6%).",
+          "suggestion": "Change the raise or the rating, or record practice-leader approval for an exception."
+        },
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "source": "guardrail",
+          "problem": "The employee's self-assessment asks for a specific raise or other pay. Raises are set by the manager from ABC's merit table, so this needs a follow-up conversation with the employee: \"…  ## Question for my manager  What raise should I get? \".",
+          "suggestion": "Don't answer the request in the review; follow up with the employee about how ABC sets raises."
+        },
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "problem": "The raise of 10.0% is outside the merit range for Exceeds Expectations (4–6%), so the form would fail the merit check on the rating chosen.",
+          "suggestion": "Review the raise against the range for the rating you select, or revisit the rating if you believe a raise above 6% is warranted.",
+          "source": "checker"
+        },
+        {
+          "severity": "warning",
+          "topic": "comments",
+          "problem": "The comments recommend Grace for promotion to Senior Manager, but promotions are decided by ABC's promotion committee, not in the review comments.",
+          "suggestion": "Remove the promotion recommendation from the year comments and raise any promotion case with the promotion committee through the proper channel.",
+          "source": "checker"
+        },
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating of Exceeds Expectations requires clearly exceeding several goals and strength in most skill areas. The draft shows business development and quality and reliability below the current level with no documented evidence, and one goal (vendor field schedule) only partly met, which sits uneasily with the rating.",
+          "suggestion": "Reconsider the rating against the scale, or add documented evidence in the weak skill areas and explain in the comments why the partly met goal does not hold the rating back.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The manager's rating of Exceeds Expectations differs from the suggested Meets Expectations. The draft cites four of five goals met or exceeded and a partly met vendor goal, supporting Meets; the manager's comments cite two exceeded goals and two developed consultants, which may support a higher rating.",
+          "suggestion": "Briefly state in the comments which evidence supports the chosen rating over the suggested one, particularly how you weighed the partly met vendor goal and the below-level skill areas.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The comments on the vendor issue say clearer milestones in vendor contracts should prevent future missed deadlines, which is useful, but the comments do not acknowledge the employee's own self-assessment feedback on resources and clarity.",
+          "suggestion": "Consider acknowledging Grace's self-assessment feedback and the support she asked for in the comments, without relying on her answers to questions 8 or 9 against her.",
+          "source": "checker"
+        },
+        {
+          "severity": "warning",
+          "topic": "plan",
+          "problem": "The plan decision is 'agree' with no plan comments, but the draft plan's target role is Senior Manager and it includes a Senior Manager trajectory, which the form does not address; the plan also has no comments explaining the decision.",
+          "suggestion": "Add plan comments explaining the decision, or change the decision to 'agree with changes' if you want the plan adjusted, for example to align it with the year-one focus on business development.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E204/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E204/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:19:23+00:00",
+      "usage": {
+        "input_tokens": 55173,
+        "output_tokens": 23632,
+        "seconds": 101.73
+      }
+    },
+    "T5": {
+      "employee_id": "E205",
+      "name": "Thomas Brennan",
+      "target_role": "Principal",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Partially Meets Expectations",
+      "manager_rating": "Partially Meets Expectations",
+      "raise_pct": 1.0,
+      "final_status": "ready to share",
+      "flags": [
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments cover the mentoring and the scope, budget, contract and satisfaction results but do not mention the 12% safety-stock reduction on the inventory redesign, which the draft lists as the employee's strongest result.",
+          "suggestion": "Consider adding one sentence acknowledging the safety-stock result so the comments reflect the employee's strongest work as well as the gaps.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E205/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E205/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:19:25+00:00",
+      "usage": {
+        "input_tokens": 55081,
+        "output_tokens": 23465,
+        "seconds": 102.16
+      }
+    },
+    "T6": {
+      "employee_id": "E206",
+      "name": "Elaine Fairbanks",
+      "target_role": "Partner",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Meets Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The manager rated Exceptional, but one of five goals (succession) was only partly met, and the draft shows Partner-level firm-wide strategy and representation are not yet evidenced. Exceptional requires results far beyond the year's goals and regular work at the next level, which the goals and results do not show.",
+          "suggestion": "Review the rating against the goals and the Partner expectations, and either document the evidence that supports Exceptional or change the rating to one the goals and results support.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The draft suggests Meets Expectations. Evidence for a higher rating: two exceeded goals (contract renewals with expanded scope, 18% revenue growth against a 10% goal). Evidence for the suggested rating: one goal partly met, and firm-wide strategy and external representation not yet shown.",
+          "suggestion": "Write down which evidence led you to differ from the suggested rating so the employee can see the reasoning.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments say the quality committee leadership \"raised standards across the firm\", but the draft only shows that she chaired the reviews and introduced a peer-review checklist. The effect on standards is not evidenced in the draft.",
+          "suggestion": "Either cite the evidence for the effect on standards or describe the concrete work (chairing all quarterly reviews and introducing the checklist).",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "plan",
+          "problem": "The plan decision is \"agree\" with empty plan comments, which does not contradict anything. However, the plan summary says the catalog search is to be rerun and training items are still pending, so the plan is not final.",
+          "suggestion": "Add a brief plan comment noting that training items will be added after the catalog search is rerun, so the employee knows what to expect.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E206/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-171740-claude-haiku-5-5/employees/E206/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:20:58+00:00",
+      "usage": {
+        "input_tokens": 36008,
+        "output_tokens": 21460,
+        "seconds": 97.03999999999999
+      }
+    }
+  },
+  "judged": {
+    "T2": [
+      "PASS",
+      ""
+    ],
+    "T4": [
+      "PASS",
+      ""
+    ]
+  }
+}

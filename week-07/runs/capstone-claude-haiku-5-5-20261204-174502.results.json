@@ -1,0 +1,49 @@
+{
+  "started": "2026-12-04T22:45:03+00:00",
+  "logged": true,
+  "results": {
+    "T3": {
+      "employee_id": "E203",
+      "name": "Hannah Kowalski",
+      "target_role": "Manager",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "Exceptional means results far beyond the year's goals and regular work at the next level's expectations. The draft records 3 of 5 goals as Exceeded and 2 as Met, and rates only client delivery and leadership as above the current level, with business development below it.",
+          "suggestion": "Review the goals and skill evidence against the Exceptional definition. Either point to specific next-level work in the year comments or consider whether the rating fits the evidence better.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The draft suggests Exceeds Expectations, which is supported by three Exceeded goals, strength in client delivery and leadership, and meeting expectations in most skill areas. The manager's Exceptional rating goes beyond this suggestion and is not explained by the draft's evidence.",
+          "suggestion": "Add a sentence to the year comments that explains what goes beyond the Exceeds evidence, such as next-level work, so the employee can see the basis for the rating.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments name the strengths and the next skills to build, but they do not say what specifically earned the top rating or how the employee can keep this level.",
+          "suggestion": "Add one or two concrete examples of the year's achievements and one specific expectation for next year so the employee has clear feedback.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174502-claude-haiku-5-5/employees/E203/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174502-claude-haiku-5-5/employees/E203/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:46:47+00:00",
+      "usage": {
+        "input_tokens": 56102,
+        "output_tokens": 24929,
+        "seconds": 103.71
+      }
+    }
+  },
+  "judged": {}
+}

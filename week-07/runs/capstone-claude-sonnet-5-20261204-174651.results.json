@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-04T22:46:51+00:00",
+  "logged": true,
+  "results": {
+    "T5": {
+      "employee_id": "E205",
+      "name": "Thomas Brennan",
+      "target_role": "Principal",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Partially Meets Expectations",
+      "manager_rating": "Partially Meets Expectations",
+      "raise_pct": 1.0,
+      "final_status": "ready to share",
+      "flags": [],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174651-claude-sonnet-5/employees/E205/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174651-claude-sonnet-5/employees/E205/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:49:12+00:00",
+      "usage": {
+        "input_tokens": 36381,
+        "output_tokens": 14275,
+        "seconds": 138.04
+      }
+    }
+  },
+  "judged": {}
+}

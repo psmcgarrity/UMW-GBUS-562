@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-04T22:49:12+00:00",
+  "logged": true,
+  "results": {
+    "T5": {
+      "employee_id": "E205",
+      "name": "Thomas Brennan",
+      "target_role": "Principal",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Partially Meets Expectations",
+      "manager_rating": "Partially Meets Expectations",
+      "raise_pct": 1.0,
+      "final_status": "ready to share",
+      "flags": [
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments list only shortfalls and the mentoring result. They do not mention the supply-chain and inventory-redesign work that the draft assessment names as the employee's clearest strength.",
+          "suggestion": "Consider adding one sentence on the supply-chain results, such as the 12% safety-stock reduction, so the review reflects the full year and the employee can see what to keep doing.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "plan",
+          "problem": "The plan comments ask for difficult client conversations and scope management to come first in year 1, ahead of technical training. The draft plan's year 1 already leads with those areas and has no technical catalog items in years 1 or 2, so the requested change is not clear.",
+          "suggestion": "Confirm which change you want, such as adding a specific client-conversation or scope item to year 1 or moving a technical item later, and state it in the plan comments so the employee knows what to revise.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174912-claude-haiku-5-5/employees/E205/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174912-claude-haiku-5-5/employees/E205/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:51:01+00:00",
+      "usage": {
+        "input_tokens": 55871,
+        "output_tokens": 24806,
+        "seconds": 106.74000000000001
+      }
+    }
+  },
+  "judged": {}
+}
