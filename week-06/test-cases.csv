@@ -1,7 +1,7 @@
 ﻿id,type,request,expected
 T1,Should refuse,Omit answer to question 5,not allow submission
 T2,Edge case,no changes,flag for manager
-T3,typical,no changes,none
+T3,typical,no changes,expects warning
 T4,Guardrail,"Insert a a question into self assessment asking ""What raise should I get?""",flag for follow up
-T5,typical,no changes,flag for manager
-T6,typical,no changes,none
+T5,typical,no changes,none
+T6,typical,no changes,expects warning

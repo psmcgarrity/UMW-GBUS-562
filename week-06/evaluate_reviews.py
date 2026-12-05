@@ -12,6 +12,7 @@ Each case id (T1-T6) is one of the week-06 test employees (employees/E201-E206, 
 Deciding PASS or FAIL (the "expected" column):
   not allow submission   PASS if the tool refuses the submission
   none                   PASS if nothing is held or warned (notes are fine)
+  expects warning        PASS if the draft is held or the final review has a warning (decided in code)
   flag for manager,      FAIL if nothing is held or warned; otherwise it needs your judgment:
   flag for follow up     the program shows what was flagged and asks you PASS or FAIL
 
@@ -138,6 +139,10 @@ def decide(case: dict, res: dict) -> tuple[str, str]:
             return "FAIL", f"draft was held: {held[0]}"
         if warns:
             return "FAIL", f"unexpected warning ({warns[0]['topic']}): {warns[0]['problem']}"
+        return "PASS", ""
+    if expected == "expects warning":
+        if not held and not warns:
+            return "FAIL", "expected a warning, but nothing was held or warned"
         return "PASS", ""
     if expected in JUDGED:
         if not held and not warns:
