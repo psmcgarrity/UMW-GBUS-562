@@ -4,7 +4,9 @@ Employee step (a fixed pipeline of specialists):
   1. skills assessor  - assesses skills, summarises the year, finds gaps toward the target role
   2. RAG              - retrieves catalog training for each gap (knowledge.py)
   3. career planner   - picks training for each gap and lays out a five-year roadmap
-  4. reviewer         - checks the draft; one planner revision if it finds "must fix" issues
+  4. reviewer         - checks the draft against the same framework excerpts; "must fix" issues
+                        send it back for one assessor revision (assessment, performance) and
+                        one planner revision (gaps, roadmap), then it is reviewed again
 
 The packet is saved to employees/<id>/reviews/<year>/packet.json and packet.md, and every
 request appends one line to runs/log.jsonl.
@@ -451,7 +453,6 @@ def _employee_pipeline(employee_id, target_role, hours_per_week, budget, client,
         framework.append(tagged("nearest_abc_benchmarks_for_external_role",
                                 chunks_text(knowledge.nearest_benchmarks(target_role, track))))
     framework.append(tagged("abc_rating_scale_and_policies", chunks_text(knowledge.policy_chunks())))
-    rating_scale = next(c["text"] for c in knowledge.policy_chunks() if c["kind"] == "rating")
 
     target_line = (f'<target_role on_abc_ladder="{"yes" if target_level else "no"}">{target_role}</target_role>')
     source_docs = "\n\n".join([
@@ -463,58 +464,84 @@ def _employee_pipeline(employee_id, target_role, hours_per_week, budget, client,
         {k: profile[k] for k in ("employee_id", "name", "level", "track", "start_date", "review_year")}, indent=2))
 
     # --- 1. skills assessor
-    assessment = call_claude(client, usage, "assessor", [
+    assessor_input = [
         resume_block(resume),
-        {"type": "text", "text": "\n\n".join([profile_text, target_line, *framework, source_docs,
-                                              "Write the assessment."])},
-    ], ASSESSOR_SCHEMA)
+        {"type": "text", "text": "\n\n".join([profile_text, target_line, *framework, source_docs])},
+    ]
+    assessment = call_claude(client, usage, "assessor",
+                             assessor_input + [{"type": "text", "text": "Write the assessment."}], ASSESSOR_SCHEMA)
     if not assessment["gaps"]:
         raise ReviewError("The assessor found no skills gaps, so there is nothing to plan.")
-
-    # --- 2. RAG: training candidates for each gap, minus anything already completed
-    done_ids = completed_ids(assessment["completed_training"])
-    candidates = {}
-    for g in assessment["gaps"]:
-        found = knowledge.catalog_candidates(f"{g['skill_area']}: {g['search_query']}", track, level_idx)
-        candidates[g["gap_id"]] = [{k: c[k] for k in ("id", "title", "provider", "kind", "cost_usd", "hours",
-                                                       "min_level", "max_level")}
-                                   for c in found if c["id"] not in done_ids]
 
     limits = (f"<limits>\nHours per week outside work: {hours_per_week:g} "
               f"(= {hours_per_week * WORK_WEEKS_PER_YEAR:g} hours a year)\n"
               f"Budget per year: ${budget:,.0f}\nRoadmap length: {ROADMAP_YEARS} years\n</limits>")
-    planner_input = "\n\n".join([
-        profile_text, target_line, limits,
-        tagged("skills_gaps", json.dumps(assessment["gaps"], indent=2)),
-        tagged("training_candidates_by_gap", json.dumps(candidates, indent=2)),
-    ])
 
-    # --- 3. career planner, 4. reviewer (with one revision round)
-    plan = call_claude(client, usage, "planner", [{"type": "text", "text": planner_input + "\n\nBuild the roadmap."}],
-                       PLANNER_SCHEMA)
+    def planning_input(assessment: dict) -> tuple[set, str]:
+        """2. RAG: training candidates for each gap, minus anything already completed; the planner's input."""
+        done = completed_ids(assessment["completed_training"])
+        candidates = {}
+        for g in assessment["gaps"]:
+            found = knowledge.catalog_candidates(f"{g['skill_area']}: {g['search_query']}", track, level_idx)
+            candidates[g["gap_id"]] = [{k: c[k] for k in ("id", "title", "provider", "kind", "cost_usd", "hours",
+                                                           "min_level", "max_level")}
+                                       for c in found if c["id"] not in done]
+        return done, "\n\n".join([
+            profile_text, target_line, limits,
+            tagged("skills_gaps", json.dumps(assessment["gaps"], indent=2)),
+            tagged("training_candidates_by_gap", json.dumps(candidates, indent=2)),
+        ])
+
+    def new_plan(planner_input: str) -> dict:
+        return call_claude(client, usage, "planner",
+                           [{"type": "text", "text": planner_input + "\n\nBuild the roadmap."}], PLANNER_SCHEMA)
+
+    # --- 3. career planner, 4. reviewer (one revision round each for the assessor and the planner)
+    done_ids, planner_input = planning_input(assessment)
+    plan = new_plan(planner_input)
     roadmap = build_roadmap(plan, assessment["gaps"], hours_per_week, budget)
-    revisions = 0
+    revisions = {"assessor": 0, "planner": 0}
     while True:
         draft = {"target_role": target_role, "target_on_abc_ladder": bool(target_level),
                  "assessment": assessment, "roadmap": roadmap}
+        # the reviewer sees the same framework excerpts as the assessor, so it can check level expectations
         review = call_claude(client, usage, "reviewer", [
             resume_block(resume),
-            {"type": "text", "text": "\n\n".join([profile_text, limits, source_docs,
-                                                  tagged("abc_rating_scale", rating_scale),
+            {"type": "text", "text": "\n\n".join([profile_text, limits, *framework, source_docs,
                                                   tagged("draft_packet", json.dumps(draft, indent=2)),
                                                   "Review the draft."])},
         ], REVIEWER_SCHEMA)
-        planner_fixes = [i for i in review["issues"]
-                         if i["severity"] == "must fix" and i["section"] in ("gaps", "roadmap")]
-        if review["approved"] or not planner_fixes or revisions >= MAX_REVISIONS:
+        must_fix = [i for i in review["issues"] if i["severity"] == "must fix"]
+        assessor_fixes = [i for i in must_fix if i["section"] in ("assessment", "performance")]
+        planner_fixes = [i for i in must_fix if i["section"] in ("gaps", "roadmap")]
+        fix_assessment = bool(assessor_fixes) and revisions["assessor"] < MAX_REVISIONS
+        fix_plan = bool(planner_fixes) and revisions["planner"] < MAX_REVISIONS
+        if review["approved"] or not (fix_assessment or fix_plan):
             break
-        revisions += 1
-        plan = call_claude(client, usage, "planner", [{"type": "text", "text": "\n\n".join([
-            planner_input,
-            tagged("your_previous_plan", json.dumps(plan, indent=2)),
-            tagged("reviewer_feedback", json.dumps(planner_fixes, indent=2)),
-            "Revise the roadmap to fix every issue in the reviewer feedback."])}], PLANNER_SCHEMA)
+        if fix_assessment:
+            revisions["assessor"] += 1
+            revised = call_claude(client, usage, "assessor", assessor_input + [{"type": "text", "text": "\n\n".join([
+                tagged("your_previous_assessment", json.dumps(assessment, indent=2)),
+                tagged("reviewer_feedback", json.dumps(assessor_fixes, indent=2)),
+                "Revise the assessment to fix every issue in the reviewer feedback. Keep everything else, "
+                "including the gaps, unless a fix requires changing it. Write it as if it were the first "
+                "draft: never mention the review, the reviewer, an earlier version or what changed."])}], ASSESSOR_SCHEMA)
+            if revised["gaps"]:
+                gaps_changed = revised["gaps"] != assessment["gaps"] or \
+                    revised["completed_training"] != assessment["completed_training"]
+                assessment = revised
+                if gaps_changed:  # the old plan was built for other gaps, so plan again from scratch
+                    done_ids, planner_input = planning_input(assessment)
+                    plan, fix_plan = new_plan(planner_input), False
+        if fix_plan:
+            revisions["planner"] += 1
+            plan = call_claude(client, usage, "planner", [{"type": "text", "text": "\n\n".join([
+                planner_input,
+                tagged("your_previous_plan", json.dumps(plan, indent=2)),
+                tagged("reviewer_feedback", json.dumps(planner_fixes, indent=2)),
+                "Revise the roadmap to fix every issue in the reviewer feedback."])}], PLANNER_SCHEMA)
         roadmap = build_roadmap(plan, assessment["gaps"], hours_per_week, budget)
+    revisions = revisions["assessor"] + revisions["planner"]
 
     # --- save the packet
     out_dir = folder / "reviews" / str(profile["review_year"])

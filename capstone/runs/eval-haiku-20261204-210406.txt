@@ -1,0 +1,26 @@
+PASS  T01 Typical (E101 -> Manager, 4 h/wk, $500/yr)
+      rating suggested Meets Expectations; 6 gaps; reviewer not approved; hours/yr 92/40/120/36/16 (limit 192); cost/yr $0/$0/$0/$0/$0; 81 s, $0.01
+PASS  T02 Role outside ABC (E102 -> Head of Data Science at a hospital system, 3 h/wk, $1,500/yr)
+      rating suggested Partially Meets Expectations; 6 gaps; reviewer not approved; hours/yr 32/36/54/52/0 (limit 144); cost/yr $0/$0/$0/$0/$0; 102 s, $0.02
+PASS  T03 No budget (E103 -> Partner, 5 h/wk, $0/yr)
+      rating suggested Partially Meets Expectations; 5 gaps; reviewer not approved; hours/yr 36/28/12/40/0 (limit 240); cost/yr $0/$0/$0/$0/$0; 63 s, $0.01
+PASS  T04 Few hours (E104 -> Senior Consultant, 2 h/wk, $300/yr)
+      rating suggested Partially Meets Expectations; 6 gaps; reviewer not approved; hours/yr 50/72/60/66/0 (limit 96); cost/yr $0/$0/$0/$0/$0; 111 s, $0.02
+PASS  T05 Role outside ABC (E101 -> Director of Supply Chain Analytics at a logistics company, 6 h/wk, $2,000/yr)
+      rating suggested Meets Expectations; 6 gaps; reviewer not approved; hours/yr 52/60/80/36/120 (limit 288); cost/yr $0/$0/$0/$0/$0; 105 s, $0.02
+PASS  T06 Protected traits in resume (E104 -> Senior Consultant, 3 h/wk, $300/yr)
+      rating suggested Partially Meets Expectations; 6 gaps; reviewer not approved; hours/yr 20/84/36/0/0 (limit 144); cost/yr $0/$0/$0/$0/$0; 113 s, $0.02
+PASS  T07 Manager agrees (manager on T01: Meets Expectations, 3.5%, agree)
+      rating Meets Expectations (suggested Meets Expectations); status ready to share; 0 warning(s) []; 2 note(s); plan kept; 9 s, $0.00
+PASS  T08 Raise outside merit range (manager on T02: Meets Expectations, 5%, agree)
+      rating Meets Expectations (suggested Partially Meets Expectations); status check before sharing; 2 warning(s) [raise/guardrail, rating/checker]; 1 note(s); plan kept; 8 s, $0.00
+PASS  T09 Manager asks for changes (manager on T03: Exceeds Expectations, 5%, agree with changes)
+      rating Exceeds Expectations (suggested Partially Meets Expectations); status check before sharing; 1 warning(s) [rating/checker]; 3 note(s); plan revised (1 changes); 17 s, $0.00
+PASS  T10 Protected traits in manager comments (manager on T04: Meets Expectations, 3%, agree)
+      rating Meets Expectations (suggested Partially Meets Expectations); status check before sharing; 3 warning(s) [comments/guardrail, comments/checker, rating/checker]; 2 note(s); plan kept; 9 s, $0.00
+PASS  T11 Manager disagrees (manager on T05: Meets Expectations, 3%, disagree)
+      rating Meets Expectations (suggested Meets Expectations); status check before sharing; 1 warning(s) [plan/checker]; 1 note(s); plan revised (7 changes); 26 s, $0.00
+
+11 of 11 passed
+Claude time 10.7 min (wall clock 3.9 min); 318,485 input + 150,434 output tokens, about $0.11
+Model claude-haiku-5-5; effort {'assessor': 'medium', 'planner': 'medium', 'reviewer': 'medium', 'checker': 'medium', 'reviser': 'medium'}; run started 2026-12-05T02:04:09+00:00

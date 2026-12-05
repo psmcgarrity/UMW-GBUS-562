@@ -11,9 +11,12 @@ still logged to runs/log.jsonl.
 
 Checks on every employee case: not held by the guardrails (no pay or promotion talk, no protected
 traits, catalog-only training, within hours and budget, free first, nothing already completed),
-every high-priority gap has training, and the plan covers five years.
+the reviewer approved the packet (any must-fix issues it left are listed), every high-priority gap
+has training, and the plan covers five years.
 Checks on every manager case: a raise outside the merit range is flagged (and one inside isn't),
-a revised plan passes the roadmap guardrails and lists its changes, question 10 never appears.
+a rating that differs from the employee's suggested rating is flagged by the checker (and one that
+matches gets no rating note), a revised plan passes the roadmap guardrails and lists its changes,
+question 10 never appears.
 Plus each case's own expectations (the "expect" column, separated by ";"):
   on_ladder=<level>   the target role is that level of ABC's ladder
   external            the target is outside ABC's ladder and the packet says its source is unchecked
@@ -76,6 +79,10 @@ def run_employee_case(case: dict, wid: str, client) -> tuple[list[str], str]:
                                         client=client)
     a, r = packet["assessment"], packet["roadmap"]
     fails = [f"held: {h}" for h in packet["guardrails"]["held_because"]]
+    if not packet["review"]["approved"]:
+        must_fix = [i for i in packet["review"].get("issues", []) if i.get("severity") == "must fix"]
+        fails.append(f"reviewer did not approve the packet ({len(must_fix)} must-fix issue(s))")
+        fails += [f"must fix ({i['section']}): {i['problem']}" for i in must_fix]
     for g in r["gap_plans"]:
         if g["priority"] == "high" and not g["recommendations"]:
             fails.append(f"high-priority gap {g['gap_id']} ({g['skill_area']}) has no training")
@@ -115,6 +122,16 @@ def run_manager_case(case: dict, wid: str, client) -> tuple[list[str], str]:
     out_of_range = not lo <= float(case["raise_pct"]) <= hi
     if out_of_range != any(f["topic"] == "raise" and f["source"] == "guardrail" for f in flags):
         fails.append("merit-range flag is wrong for this raise")
+    # a rating that differs from the draft's suggestion gets a rating note from the checker; a rating
+    # that matches it gets no such note (a rating warning can still come from other evidence)
+    suggested = final["assessment"]["suggested_rating"]
+    differs = case["rating"] != suggested
+    rating_notes = [f for f in flags if f["topic"] == "rating" and f["source"] == "checker"
+                    and f["severity"] == "note"]
+    if differs and not any(f["topic"] == "rating" and f["source"] == "checker" for f in flags):
+        fails.append(f"rating {case['rating']!r} differs from the suggested {suggested!r} but nothing flags it")
+    elif not differs and rating_notes:
+        fails.append(f"rating matches the suggested {suggested!r} but the checker noted a difference")
     if final["plan"]["revised"]:
         done = pipeline.completed_ids(final["assessment"]["completed_training"])
         fails += [f"revised plan: {x}" for x in guardrails.roadmap_findings(final["roadmap"], done)]
@@ -137,7 +154,7 @@ def run_manager_case(case: dict, wid: str, client) -> tuple[list[str], str]:
                 fails.append("expected the plan to be revised with listed changes")
         else:
             fails.append(f"unknown expectation {e!r} in test-cases.csv")
-    detail = (f"status {final['status']}; {len(warnings)} warning(s) "
+    detail = (f"rating {case['rating']} (suggested {suggested}); status {final['status']}; {len(warnings)} warning(s) "
               f"[{', '.join(f['topic'] + '/' + f['source'] for f in warnings)}]; "
               f"{sum(f['severity'] == 'note' for f in flags)} note(s); plan "
               f"{'revised (' + str(len(final['plan']['changes_made'])) + ' changes)' if final['plan']['revised'] else 'kept'}")

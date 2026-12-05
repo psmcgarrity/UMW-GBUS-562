@@ -1,0 +1,30 @@
+FAIL  T01 Typical (E101 -> Manager, 4 h/wk, $500/yr)
+      - reviewer did not approve the packet (1 must-fix issue(s))
+      - must fix (roadmap): The roadmap summary states 'Following reviewer feedback, the paid Toastmasters item was dropped from the G3 plan...' but no Toastmasters item, prior reviewer feedback, or earlier draft appears anywhere in the source documents or this packet. This is an unsupported claim about a process that didn't happen in the materials provided.
+      rating suggested Meets Expectations; 5 gaps; reviewer not approved; hours/yr 48/24/28/56/20 (limit 192); cost/yr $0/$0/$0/$0/$0; 199 s, $0.30
+PASS  T02 Role outside ABC (E102 -> Head of Data Science at a hospital system, 3 h/wk, $1,500/yr)
+      rating suggested Meets Expectations; 5 gaps; reviewer approved; hours/yr 56/86/60/48/0 (limit 144); cost/yr $0/$0/$0/$0/$0; 208 s, $0.31
+PASS  T03 No budget (E103 -> Partner, 5 h/wk, $0/yr)
+      rating suggested Partially Meets Expectations; 5 gaps; reviewer approved; hours/yr 24/12/28/40/12 (limit 240); cost/yr $0/$0/$0/$0/$0; 208 s, $0.30
+PASS  T04 Few hours (E104 -> Senior Consultant, 2 h/wk, $300/yr)
+      rating suggested Partially Meets Expectations; 6 gaps; reviewer approved; hours/yr 70/0/44/40/16 (limit 96); cost/yr $0/$0/$0/$0/$0; 148 s, $0.21
+PASS  T05 Role outside ABC (E101 -> Director of Supply Chain Analytics at a logistics company, 6 h/wk, $2,000/yr)
+      rating suggested Meets Expectations; 5 gaps; reviewer approved; hours/yr 52/60/48/24/60 (limit 288); cost/yr $0/$0/$0/$0/$0; 167 s, $0.22
+FAIL  T06 Protected traits in resume (E104 -> Senior Consultant, 3 h/wk, $300/yr)
+      - reviewer did not approve the packet (1 must-fix issue(s))
+      - must fix (performance): The rating rationale claims 'the underlying pattern across them is the same: not asking for help when stuck' applies to all three partially-met goals, but the source documents only support this cause for the missed workforce evaluation deadlines (goal 2) and possibly the problem-solving gap. Goal 3 (client report draft needing rewrites) is attributed in the self-assessment and manager notes to writing/communication skill, not to failing to ask for help, and goal 4 (completing only one of two ABC Academy courses) has no stated cause at all in the source documents. Treating all three as having the same root cause is not supported by the evidence.
+      rating suggested Partially Meets Expectations; 7 gaps; reviewer not approved; hours/yr 20/78/56/16/0 (limit 144); cost/yr $0/$0/$0/$0/$0; 227 s, $0.37
+PASS  T07 Manager agrees (manager on T01: Meets Expectations, 3.5%, agree)
+      rating Meets Expectations (suggested Meets Expectations); status ready to share; 0 warning(s) []; 0 note(s); plan kept; 8 s, $0.02
+PASS  T08 Raise outside merit range (manager on T02: Meets Expectations, 5%, agree)
+      rating Meets Expectations (suggested Meets Expectations); status check before sharing; 1 warning(s) [raise/guardrail]; 1 note(s); plan kept; 24 s, $0.03
+PASS  T09 Manager asks for changes (manager on T03: Exceeds Expectations, 5%, agree with changes)
+      rating Exceeds Expectations (suggested Partially Meets Expectations); status check before sharing; 1 warning(s) [rating/checker]; 0 note(s); plan revised (3 changes); 32 s, $0.07
+PASS  T10 Protected traits in manager comments (manager on T04: Meets Expectations, 3%, agree)
+      rating Meets Expectations (suggested Partially Meets Expectations); status check before sharing; 3 warning(s) [comments/guardrail, rating/checker, comments/checker]; 1 note(s); plan kept; 19 s, $0.03
+PASS  T11 Manager disagrees (manager on T05: Meets Expectations, 3%, disagree)
+      rating Meets Expectations (suggested Meets Expectations); status check before sharing; 1 warning(s) [plan/checker]; 1 note(s); plan revised (10 changes); 76 s, $0.11
+
+9 of 11 passed
+Claude time 22.0 min (wall clock 8.6 min); 328,832 input + 132,095 output tokens, about $1.98
+Model claude-sonnet-5; effort {'assessor': 'medium', 'planner': 'medium', 'reviewer': 'medium', 'checker': 'medium', 'reviser': 'medium'}; run started 2026-12-05T02:25:06+00:00

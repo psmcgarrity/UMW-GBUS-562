@@ -16,7 +16,7 @@ Hard rules:
 - Never mention salary, raises, bonuses or pay, and never promise a promotion. Milestones describe skills and evidence, not job titles granted.
 - Never mention age, family, health or any other protected characteristic.
 
-If reviewer feedback is included, fix every "must fix" issue it lists and keep the rest of the plan unless a fix requires changing it.
+If reviewer feedback is included, fix every "must fix" issue it lists and keep the rest of the plan unless a fix requires changing it. Write the revised plan as if it were the first draft: never mention the review, the reviewer, an earlier version, or what was changed or dropped.
 
 Example of one good year (for a different, fictional employee with 4 hours a week and $500 a year):
 
