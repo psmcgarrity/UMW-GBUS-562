@@ -1,0 +1,54 @@
+ELENA MARSH
+Washington, DC | elena.marsh@example.com | (FICTIONAL PERSON - COURSE PROJECT)
+
+SUMMARY
+Operations research leader with 20 years of experience in supply-chain optimization,
+logistics, scheduling and simulation for government and commercial clients. Partner
+leading ABC's Operations Research practice (about 110 staff, $38M annual revenue).
+Recently completed a Master of Science in AI in Business and is building ABC's
+AI-enabled decision-support offering.
+
+EXPERIENCE
+ABC Consulting, Washington, DC
+Partner, Operations Research Practice                              Jan 2023 - present
+- Leads the Operations Research practice; grew revenue from $31M to $38M in three years.
+- Owns ABC's two largest logistics client relationships (a federal defense logistics
+  agency and a national parcel carrier), together worth $12M a year.
+- Launched ABC's AI-enabled decision-support offering in 2026: four engagements sold,
+  $2.6M in new work.
+- Sits on ABC's strategy committee; co-wrote the firm's 2026-2030 growth plan.
+
+Principal, Operations Research Practice                            Jan 2020 - Dec 2022
+- Led the supply chain and logistics area (35 staff) and a $9M client portfolio.
+- Set the practice's standards for optimization and simulation model review.
+- Presented at three national operations research conferences.
+
+Senior Manager, Operations Research Practice                       Jan 2017 - Dec 2019
+- Managed four managers and a $5M sales target; won a $7M five-year inventory
+  optimization contract with a federal agency.
+
+Manager, Operations Research Practice                              Jan 2014 - Dec 2016
+- Ran network design and warehouse location engagements of up to $1.5M.
+
+Consultant to Senior Consultant, Operations Research Practice      May 2009 - Dec 2013
+- Built mixed-integer programs for fleet scheduling and capacity planning.
+
+Northfield Logistics Group (fictional), Baltimore, MD
+Operations Research Analyst                                        Jun 2006 - Apr 2009
+- Built routing and inventory models for regional distribution centers.
+
+EDUCATION
+M.S. AI in Business, University of Mary Washington                             2026
+B.S. Mathematics, Ridgeway State University (fictional)                        2006
+
+SKILLS
+Optimization: linear, integer and stochastic programming; network design; scheduling
+Simulation: discrete-event simulation, capacity and queueing models
+AI and analytics: large language models, prompt engineering, retrieval-augmented
+  generation, AI governance and evaluation, machine learning for forecasting
+Tools: Python, Gurobi, CPLEX, AnyLogic, SQL
+Leadership: practice management, P&L ownership, executive client relationships
+
+CERTIFICATIONS AND SERVICE
+Certified Analytics Professional (CAP)
+Advisory board member, regional operations research society (fictional)

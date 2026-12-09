@@ -48,7 +48,58 @@
           <details id="sa-details" open>
             <summary>Ten questions about your year <span id="sa-count" class="count"></span></summary>
             <p id="sa-note" class="hint"></p>
-            <div id="sa-questions"></div>
+            <div id="sa-questions">
+              <!-- The ten self-assessment questions. Keep the wording the same as
+                   SELF_ASSESSMENT_QUESTIONS in pipeline.py: app.js rebuilds this list from
+                   pipeline.py, with the employee's saved answers, when an employee is picked. -->
+              <div class="question">
+                <label for="sa_1"><span class="num">1.</span>List your top 2-3 accomplishments from the past year.</label>
+                <textarea id="sa_1" name="sa_1" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_2"><span class="num">2.</span>Which project or task are you most proud of, and what made it successful?</label>
+                <textarea id="sa_2" name="sa_2" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_3"><span class="num">3.</span>What was one task or event that was harder than you thought it would be?</label>
+                <textarea id="sa_3" name="sa_3" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_4"><span class="num">4.</span>Did you take on any responsibilities outside of your core job description? If so, what was the outcome?</label>
+                <textarea id="sa_4" name="sa_4" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_5"><span class="num">5.</span>What new skills, tools, or knowledge did you gain during this period?</label>
+                <textarea id="sa_5" name="sa_5" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_6"><span class="num">6.</span>Looking back, is there a project or situation you would handle differently today? Why?</label>
+                <textarea id="sa_6" name="sa_6" rows="3"></textarea>
+              </div>
+              <div class="question">
+                <label for="sa_7"><span class="num">7.</span>Which areas of your role do you feel most confident in, and where would you like more training or mentorship?</label>
+                <textarea id="sa_7" name="sa_7" rows="3"></textarea>
+              </div>
+              <div class="question feedback">
+                <label for="sa_8"><span class="num">8.</span>What can I (as your manager) start, stop, or continue doing to better support your success?</label>
+                <textarea id="sa_8" name="sa_8" rows="3"></textarea>
+              </div>
+              <div class="question feedback">
+                <label for="sa_9"><span class="num">9.</span>Do you feel you have the resources, tools, and clarity needed to do your best work?</label>
+                <textarea id="sa_9" name="sa_9" rows="3"></textarea>
+              </div>
+              <div class="question feedback">
+                <label id="sa-label-10"><span class="num">10.</span>On a scale of 1-5, how likely are you to recommend ABC as a place to work?</label>
+                <div class="scale" role="radiogroup" aria-labelledby="sa-label-10">
+                  <label><input type="radio" name="sa_10" value="1">1</label>
+                  <label><input type="radio" name="sa_10" value="2">2</label>
+                  <label><input type="radio" name="sa_10" value="3">3</label>
+                  <label><input type="radio" name="sa_10" value="4">4</label>
+                  <label><input type="radio" name="sa_10" value="5">5</label>
+                  <span class="ends"><span>1 = not at all likely</span><span>5 = extremely likely</span></span>
+                </div>
+              </div>
+            </div>
             <p class="hint">Questions 8–9 are feedback for your manager and are never used to judge your performance or rating.
               Question 10 is recorded separately and is not shown to your manager.
               Please don't ask for a specific raise here: raises are set by your manager using ABC's merit table.</p>

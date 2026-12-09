@@ -1,0 +1,12 @@
+{
+  "employee_id": "E105",
+  "name": "Elena Marsh",
+  "level": "Partner",
+  "track": "Operations Research",
+  "manager": "Richard Okoye",
+  "manager_level": "Partner",
+  "start_date": "2009-05-18",
+  "office": "Washington, DC",
+  "review_year": 2026,
+  "fictional": true
+}

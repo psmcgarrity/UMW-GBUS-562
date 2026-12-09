@@ -42,7 +42,7 @@ claude-haiku-5-5  6/6     $0.0159          98                  $6.38
 ## Reflection
 Model chosen: claude-sonnet-5
 Reason: Quality, the results from Sonnet were similar to haiku, except haiku added warnings that didn't apply. While there is a cost difference, it's worth the extra investment to get better quality results. 
-Monthly volume: 35
-Monthly cost: $7.86
+Monthly volume: 34
+Monthly cost: $9.42
 
 
