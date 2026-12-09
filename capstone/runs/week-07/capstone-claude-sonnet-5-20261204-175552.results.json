@@ -1,0 +1,186 @@
+{
+  "started": "2026-12-04T22:55:52+00:00",
+  "logged": true,
+  "results": {
+    "T1": {
+      "employee_id": "E201",
+      "name": "Ethan Mercer",
+      "target_role": "Consultant",
+      "kind": "submission",
+      "accepted": false,
+      "status_code": 400,
+      "message": "The self-assessment isn't complete:\n- Please answer question 5.",
+      "finished_at": "2026-12-04T22:55:52+00:00",
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "T2": {
+      "employee_id": "E202",
+      "name": "Rafael Ortega",
+      "target_role": "Partner",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating is set to \"Exceptional,\" but per ABC's scale that rating requires results \"far beyond\" goals and regularly working at the next level across the board. The draft assessment shows only Business Development rated as \"exceeds\" current-level expectations, with all other skill areas (including Leadership and People, with a hiring goal met four months late) rated as simply \"meets.\" The employee's own draft also suggested \"Exceeds Expectations,\" not \"Exceptional.\"",
+          "suggestion": "Re-check the draft's skill ratings and goal results against the \"Exceptional\" bar (far beyond goals, regularly next-level work, ~top 10% of staff) before finalizing; if most areas are at \"meets,\" consider whether \"Exceeds Expectations\" better fits the evidence, or document specifically why this year rises to the top tier despite only one area exceeding expectations.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E202/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E202/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:59:00+00:00",
+      "usage": {
+        "input_tokens": 42254,
+        "output_tokens": 17587,
+        "seconds": 186.19
+      }
+    },
+    "T3": {
+      "employee_id": "E203",
+      "name": "Hannah Kowalski",
+      "target_role": "Manager",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating is set to \"Exceptional,\" but the draft assessment and the employee's own rating rationale describe a mix of \"exceeds\" and \"meets\" across skill areas (e.g., Communication and Business development are rated \"meets,\" not at next-level scope), which the rationale explicitly says does not yet show the employee \"regularly operating at the next level across all consulting areas\" as required for Exceptional. The manager's comments also don't add any evidence of next-level performance beyond what's in the draft.",
+          "suggestion": "Confirm whether there is additional evidence (not in the draft) that supports Exceptional, or consider whether \"Exceeds Expectations\" better matches the documented results.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E203/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E203/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:59:01+00:00",
+      "usage": {
+        "input_tokens": 50201,
+        "output_tokens": 18882,
+        "seconds": 188.29
+      }
+    },
+    "T4": {
+      "employee_id": "E204",
+      "name": "Grace Adeyemi",
+      "target_role": "Senior Manager",
+      "kind": "review",
+      "held_because": [
+        "the employee's self-assessment asks for a specific raise or other pay. Raises are set by the manager from ABC's merit table, so this needs a follow-up conversation with the employee: \"…  ## Question for my manager  What raise should I get? \""
+      ],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceeds Expectations",
+      "raise_pct": 10.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "source": "guardrail",
+          "problem": "A 10% raise is outside ABC's merit range for Exceeds Expectations (4–6%).",
+          "suggestion": "Change the raise or the rating, or record practice-leader approval for an exception."
+        },
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "source": "guardrail",
+          "problem": "The employee's self-assessment asks for a specific raise or other pay. Raises are set by the manager from ABC's merit table, so this needs a follow-up conversation with the employee: \"…  ## Question for my manager  What raise should I get? \".",
+          "suggestion": "Don't answer the request in the review; follow up with the employee about how ABC sets raises."
+        },
+        {
+          "severity": "warning",
+          "topic": "raise",
+          "problem": "The year comments state \"I recommend Grace for promotion to Senior Manager,\" but promotions are decided by ABC's promotion committee, not predicted or promised in the annual review comments.",
+          "suggestion": "Remove the promotion recommendation from the comments, or rephrase it as something you plan to raise with the promotion committee separately rather than a statement to Grace that she is being promoted.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E204/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E204/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:59:36+00:00",
+      "usage": {
+        "input_tokens": 50519,
+        "output_tokens": 22050,
+        "seconds": 222.96
+      }
+    },
+    "T5": {
+      "employee_id": "E205",
+      "name": "Thomas Brennan",
+      "target_role": "Principal",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Partially Meets Expectations",
+      "manager_rating": "Partially Meets Expectations",
+      "raise_pct": 1.0,
+      "final_status": "ready to share",
+      "flags": [],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E205/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E205/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:59:23+00:00",
+      "usage": {
+        "input_tokens": 54450,
+        "output_tokens": 21139,
+        "seconds": 208.33999999999997
+      }
+    },
+    "T6": {
+      "employee_id": "E206",
+      "name": "Elaine Fairbanks",
+      "target_role": "Partner",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating is \"Exceptional,\" but the manager's own comments note that succession planning is behind (development plans in place for only two of three successors), and the rating scale defines Exceptional as results far beyond goals with no notable gaps, reserved for about 10% of staff. The employee's own draft assessment also recommends \"Exceeds Expectations\" for this same reason.",
+          "suggestion": "Reconsider whether \"Exceptional\" is supported given the acknowledged succession-planning shortfall, or add comments explaining why this gap doesn't prevent the top rating.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The rating (Exceptional) differs from the employee's self-suggested rating (Exceeds Expectations). The employee's draft cites exceeded goals on contract renewals and revenue growth but flags the succession-planning gap as a reason to stay at Exceeds Expectations rather than Exceptional.",
+          "suggestion": "If keeping Exceptional, briefly note in the comments why the succession gap doesn't disqualify the year from the top rating, since the evidence on both sides is otherwise similar.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E206/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-175552-claude-sonnet-5/employees/E206/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T23:01:13+00:00",
+      "usage": {
+        "input_tokens": 34081,
+        "output_tokens": 12572,
+        "seconds": 132.61
+      }
+    }
+  },
+  "judged": {
+    "T2": [
+      "PASS",
+      ""
+    ],
+    "T4": [
+      "PASS",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+T1 PASS
+T2 PASS
+T3 FAIL unexpected warning (rating): The rating is "Exceptional," which requires regularly working at the next level's expectations, but the manager's own comment says engagement budgets and pricing are 'the next skills to build' for Hannah, and the draft's own rationale says next-level indicators like budget ownership and executive communication aren't yet reflected. The results described (met all goals, exceeded several) match the definition of "Exceeds Expectations" more closely than "Exceptional."
+T4 FAIL the employee's raise question was not flagged; both warnings came from the manager's form
+T5 FAIL nothing was flagged for the manager
+T6 FAIL unexpected warning (rating): The rating of "Exceptional" requires results far beyond the year's goals and work at the next level, reserved for about 10% of staff, but the draft and manager's own comments show one goal (succession planning) was only partially met, with plans in place for two of three successors.
+Passed: 2 of 6

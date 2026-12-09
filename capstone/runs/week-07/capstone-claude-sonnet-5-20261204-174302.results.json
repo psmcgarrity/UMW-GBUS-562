@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-04T22:43:02+00:00",
+  "logged": true,
+  "results": {
+    "T3": {
+      "employee_id": "E203",
+      "name": "Hannah Kowalski",
+      "target_role": "Manager",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Exceeds Expectations",
+      "manager_rating": "Exceptional",
+      "raise_pct": 7.0,
+      "final_status": "check before sharing",
+      "flags": [
+        {
+          "severity": "warning",
+          "topic": "rating",
+          "problem": "The rating \"Exceptional\" requires results far beyond goals and regularly working at the next level across the board, but the draft assessment shows this only in some skill areas (client delivery, leadership, problem solving, supply chain) while others (communication, business development, simulation, tools) are rated as simply \"meets\" current level, and the draft explicitly notes she hasn't yet taken on Manager-level responsibilities like owning budgets or leading proposals.",
+          "suggestion": "Confirm whether the full body of evidence supports Exceptional under ABC's scale, or consider whether Exceeds Expectations better fits the mix of exceeded and met goals.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "rating",
+          "problem": "The employee's draft suggested \"Exceeds Expectations\", citing that Manager-level responsibilities (owning budgets, leading proposals) haven't yet been taken on, while the manager's rating of \"Exceptional\" relies on the same underlying evidence but weighs it more heavily toward next-level performance.",
+          "suggestion": "Note in the comments why you weighed the evidence differently from the self-assessment's suggested rating, so the employee understands the reasoning.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174302-claude-sonnet-5/employees/E203/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-174302-claude-sonnet-5/employees/E203/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:45:02+00:00",
+      "usage": {
+        "input_tokens": 29462,
+        "output_tokens": 11709,
+        "seconds": 119.21000000000001
+      }
+    }
+  },
+  "judged": {}
+}

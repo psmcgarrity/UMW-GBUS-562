@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-04T22:35:56+00:00",
+  "logged": true,
+  "results": {
+    "T5": {
+      "employee_id": "E205",
+      "name": "Thomas Brennan",
+      "target_role": "Principal",
+      "kind": "review",
+      "held_because": [],
+      "suggested_rating": "Partially Meets Expectations",
+      "manager_rating": "Partially Meets Expectations",
+      "raise_pct": 1.0,
+      "final_status": "ready to share",
+      "flags": [
+        {
+          "severity": "note",
+          "topic": "comments",
+          "problem": "The year comments omit the inventory redesign that cut a client's safety stock by 12%, a clear result the draft lists as a strength, along with the technical skill gains in Python and Gurobi.",
+          "suggestion": "Consider adding one sentence acknowledging the safety-stock result and the technical progress so the feedback reflects the full year and not only the misses.",
+          "source": "checker"
+        },
+        {
+          "severity": "note",
+          "topic": "plan",
+          "problem": "The plan comments ask to put scope-change management and difficult client conversations first in year 1, ahead of technical training, but the draft's year 1 already focuses on those areas and contains no technical training item to move behind them.",
+          "suggestion": "Specify which change you want, such as a required first milestone, an earlier deadline, or a named scope-change course, so the revised plan can reflect it clearly.",
+          "source": "checker"
+        }
+      ],
+      "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-173556-claude-haiku-5-5/employees/E205/reviews/2026/packet.md",
+      "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-07/runs/capstone-workspace/20261204-173556-claude-haiku-5-5/employees/E205/reviews/2026/final-review.md",
+      "finished_at": "2026-12-04T22:37:14+00:00",
+      "usage": {
+        "input_tokens": 36697,
+        "output_tokens": 16920,
+        "seconds": 75.84
+      }
+    }
+  },
+  "judged": {}
+}

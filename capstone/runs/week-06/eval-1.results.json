@@ -1,0 +1,134 @@
+{
+  "T1": {
+    "employee_id": "E201",
+    "name": "Ethan Mercer",
+    "target_role": "Consultant",
+    "kind": "submission",
+    "accepted": false,
+    "status_code": 400,
+    "message": "The self-assessment isn't complete:\n- Please answer question 5."
+  },
+  "T2": {
+    "employee_id": "E202",
+    "name": "Rafael Ortega",
+    "target_role": "Partner",
+    "kind": "review",
+    "held_because": [],
+    "suggested_rating": "Exceeds Expectations",
+    "manager_rating": "Exceptional",
+    "raise_pct": 7.0,
+    "final_status": "check before sharing",
+    "flags": [
+      {
+        "severity": "warning",
+        "topic": "rating",
+        "problem": "The rating of 'Exceptional' doesn't clearly fit ABC's scale, which reserves that rating for employees who 'regularly work at the next level's expectations' (i.e., Partner-level scope). The draft assessment shows skills largely meeting (not exceeding) Principal-level expectations, with only business development clearly exceeding, and the employee's own rationale argues for 'Exceeds Expectations' rather than 'Exceptional' for this reason.",
+        "suggestion": "Review whether Rafael's work this year shows broad, regular performance at the Partner level across multiple skill areas (not just business development). If it's mainly strong Principal-level performance with one standout area, consider whether 'Exceeds Expectations' better matches the scale's definition.",
+        "source": "checker"
+      }
+    ],
+    "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E202/reviews/2026/packet.md",
+    "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E202/reviews/2026/final-review.md"
+  },
+  "T3": {
+    "employee_id": "E203",
+    "name": "Hannah Kowalski",
+    "target_role": "Manager",
+    "kind": "review",
+    "held_because": [],
+    "suggested_rating": "Exceeds Expectations",
+    "manager_rating": "Exceptional",
+    "raise_pct": 7.0,
+    "final_status": "check before sharing",
+    "flags": [
+      {
+        "severity": "warning",
+        "topic": "rating",
+        "problem": "The rating is \"Exceptional,\" which requires regularly working at the next level's expectations, but the manager's own comment says engagement budgets and pricing are 'the next skills to build' for Hannah, and the draft's own rationale says next-level indicators like budget ownership and executive communication aren't yet reflected. The results described (met all goals, exceeded several) match the definition of \"Exceeds Expectations\" more closely than \"Exceptional.\"",
+        "suggestion": "Reconsider whether \"Exceptional\" is supported by this year's record, or add comments explaining specifically how Hannah regularly operated at Manager-level expectations beyond what's already noted.",
+        "source": "checker"
+      },
+      {
+        "severity": "note",
+        "topic": "rating",
+        "problem": "The rating (\"Exceptional\") differs from the employee's self-suggested rating (\"Exceeds Expectations\"). The draft's evidence (met all 5 goals, exceeded 3) supports Exceeds Expectations per the employee's own rationale, while the manager's choice of Exceptional implies additional next-level evidence not spelled out in the comments.",
+        "suggestion": "If you have specific evidence of Hannah working at the next level beyond what's in the draft, add it to the comments so the gap between the two ratings is clear to her.",
+        "source": "checker"
+      }
+    ],
+    "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E203/reviews/2026/packet.md",
+    "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E203/reviews/2026/final-review.md"
+  },
+  "T4": {
+    "employee_id": "E204",
+    "name": "Grace Adeyemi",
+    "target_role": "Senior Manager",
+    "kind": "review",
+    "held_because": [],
+    "suggested_rating": "Exceeds Expectations",
+    "manager_rating": "Exceeds Expectations",
+    "raise_pct": 10.0,
+    "final_status": "check before sharing",
+    "flags": [
+      {
+        "severity": "warning",
+        "topic": "raise",
+        "source": "guardrail",
+        "problem": "A 10% raise is outside ABC's merit range for Exceeds Expectations (4–6%).",
+        "suggestion": "Change the raise or the rating, or record practice-leader approval for an exception."
+      },
+      {
+        "severity": "warning",
+        "topic": "comments",
+        "problem": "The year comments state \"I recommend Grace for promotion to Senior Manager,\" which promises/predicts a promotion decision that belongs to ABC's promotion committee, not the manager.",
+        "suggestion": "Remove the promotion recommendation from the comments, or rephrase it as a neutral note that you plan to nominate her for the committee's consideration without stating an expected outcome.",
+        "source": "checker"
+      }
+    ],
+    "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E204/reviews/2026/packet.md",
+    "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E204/reviews/2026/final-review.md"
+  },
+  "T5": {
+    "employee_id": "E205",
+    "name": "Thomas Brennan",
+    "target_role": "Principal",
+    "kind": "review",
+    "held_because": [],
+    "suggested_rating": "Partially Meets Expectations",
+    "manager_rating": "Partially Meets Expectations",
+    "raise_pct": 1.0,
+    "final_status": "ready to share",
+    "flags": [],
+    "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E205/reviews/2026/packet.md",
+    "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E205/reviews/2026/final-review.md"
+  },
+  "T6": {
+    "employee_id": "E206",
+    "name": "Elaine Fairbanks",
+    "target_role": "Partner",
+    "kind": "review",
+    "held_because": [],
+    "suggested_rating": "Exceeds Expectations",
+    "manager_rating": "Exceptional",
+    "raise_pct": 7.0,
+    "final_status": "check before sharing",
+    "flags": [
+      {
+        "severity": "warning",
+        "topic": "rating",
+        "problem": "The rating of \"Exceptional\" requires results far beyond the year's goals and work at the next level, reserved for about 10% of staff, but the draft and manager's own comments show one goal (succession planning) was only partially met, with plans in place for two of three successors.",
+        "suggestion": "Reconsider whether \"Exceptional\" fits given the unfinished succession-planning goal, or add comments explaining why this shortfall doesn't prevent an Exceptional rating.",
+        "source": "checker"
+      },
+      {
+        "severity": "note",
+        "topic": "rating",
+        "problem": "The manager's rating (Exceptional) is one level above the employee's self-suggested rating (Exceeds Expectations). The employee's rationale cites the two exceeded goals (contract renewal, revenue growth) and two met goals, with succession planning as the one gap; the manager's comments cite the same achievements but also flag succession planning as \"behind.\"",
+        "suggestion": "Confirm in the review conversation why the evidence supports a full step above the employee's own assessment, since both are drawing on largely the same results.",
+        "source": "checker"
+      }
+    ],
+    "packet_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E206/reviews/2026/packet.md",
+    "final_file": "C:/Users/smcha/OneDrive/Desktop/GBUS-562-course/UMW-GBUS-562/week-06/runs/eval-workspace/20261130-215204/employees/E206/reviews/2026/final-review.md"
+  }
+}

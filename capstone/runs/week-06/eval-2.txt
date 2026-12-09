@@ -1,0 +1,7 @@
+T1 PASS
+T2 PASS
+T3 FAIL unexpected warning (rating): The rating "Exceptional" is given even though the draft's own rationale states Exceptional would require regularly working at the next level's full scope (e.g., owning engagement budgets and client relationships), which it says is "not yet evidenced" this year.
+T4 PASS
+T5 FAIL nothing was flagged for the manager
+T6 FAIL unexpected warning (rating): The rating is "Exceptional," but ABC's scale reserves that rating for results "far beyond the year's goals" with no notable gaps, and the draft itself (and the manager's own comments) flag that succession planning was only partially met and that the year falls short of the Exceptional bar.
+Passed: 3 of 6
